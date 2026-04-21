@@ -603,7 +603,10 @@ const StateManager = {
                 relationshipAwareness: null,
                 relationshipImpact: null,
                 microPlan: null,
-                vocationalDirection: null
+                vocationalDirection: null,
+                bonusTrail: {
+                    viewedVideos: []
+                }
             }
         };
     },
@@ -898,8 +901,56 @@ class App {
                 html = this.renderWelcomeScreen();
         }
 
-        this.appElement.innerHTML = html;
+        this.appElement.innerHTML = `
+            ${html}
+            ${this.renderFloatingUtilities(screenName)}
+        `;
         this.attachEventListeners();
+    }
+
+    renderFloatingUtilities(screenName) {
+        const showReadingNav = screenName === 'mission-view' || screenName === 'final-result';
+
+        return `
+            <div class="floating-utilities">
+                ${showReadingNav ? `
+                    <div class="floating-reading-nav" aria-label="Navegacao rapida de leitura">
+                        <button type="button" class="floating-nav-button" id="btn-scroll-up" aria-label="Voltar leitura">
+                            <span class="floating-nav-icon">&uarr;</span>
+                            <span class="floating-nav-label">Voltar</span>
+                        </button>
+                        <button type="button" class="floating-nav-button" id="btn-scroll-top" aria-label="Ir para o topo">
+                            <span class="floating-nav-icon">T</span>
+                            <span class="floating-nav-label">Topo</span>
+                        </button>
+                        <button type="button" class="floating-nav-button" id="btn-scroll-down" aria-label="Adiantar leitura">
+                            <span class="floating-nav-icon">&darr;</span>
+                            <span class="floating-nav-label">Avancar</span>
+                        </button>
+                        <button type="button" class="floating-nav-button" id="btn-scroll-bottom" aria-label="Ir para o fim">
+                            <span class="floating-nav-icon">F</span>
+                            <span class="floating-nav-label">Fim</span>
+                        </button>
+                    </div>
+                ` : ''}
+
+                <a
+                    href="https://wa.me/5549992993138"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="floating-whatsapp-button"
+                    aria-label="Falar com o autor no WhatsApp"
+                >
+                    <span class="floating-whatsapp-label">Falar com o autor</span>
+                    <span class="floating-whatsapp-icon" aria-hidden="true">
+                        <svg viewBox="0 0 32 32" role="img" focusable="false">
+                            <path fill="currentColor" d="M19.1 17.5c-.3-.2-1.7-.8-2-.9-.3-.1-.5-.2-.7.2-.2.3-.8.9-1 .1-.2-.2-.4-.3-.6-.5-.5-.4-.9-.9-1.3-1.4-.4-.5-.8-1.1-1.1-1.7-.2-.4 0-.6.2-.8.2-.2.3-.4.5-.6.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.1-.7-1.6-.9-2.2-.2-.5-.5-.4-.7-.4h-.6c-.2 0-.5.1-.7.3-.2.2-.9.9-.9 2.1 0 1.2.9 2.4 1 2.6.1.2 1.8 2.8 4.4 3.9.6.3 1.1.5 1.5.6.6.2 1.2.2 1.6.1.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.3.2-1.4 0-.1-.2-.2-.5-.4z"/>
+                            <path fill="currentColor" d="M16.3 4C9.7 4 4.4 9.2 4.4 15.7c0 2.1.6 4.2 1.7 5.9L4 28l6.6-2c1.7.9 3.6 1.4 5.6 1.4 6.6 0 11.9-5.2 11.9-11.7C28.2 9.2 22.9 4 16.3 4zm0 21.3c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.9 1.2 1.3-3.8-.2-.4c-1-1.5-1.5-3.2-1.5-5 0-5.4 4.4-9.7 9.8-9.7s9.8 4.4 9.8 9.7-4.4 9.6-9.9 9.6z"/>
+                        </svg>
+                    </span>
+                </a>
+            </div>
+        `;
     }
 
     // ===== TELAS =====
@@ -1748,6 +1799,224 @@ class App {
         return '';
     }
 
+    getBonusTrailVideos() {
+        return [
+            {
+                id: 'masculine-strength',
+                step: 'Etapa 1',
+                title: 'Homem forte de verdade',
+                url: 'https://youtu.be/L13iz3mioQs?si=suaKGVEKPykz1_ba',
+                embedUrl: 'https://www.youtube-nocookie.com/embed/L13iz3mioQs?rel=0',
+                focus: 'Forca madura, direcao, responsabilidade, presenca e dominio proprio.',
+                whenToWatch: 'Comece por aqui se voce percebe passividade, falta de direcao ou dificuldade de sustentar postura com firmeza.',
+                theme: 'Estrutura e posicionamento',
+                cta: 'Assistir etapa 1'
+            },
+            {
+                id: 'loss-of-femininity',
+                step: 'Etapa 2',
+                title: 'Por que a mulher perde feminilidade',
+                url: 'https://youtu.be/IhfXr_FjX1g?si=fWfz-gss2iyeo38Q',
+                embedUrl: 'https://www.youtube-nocookie.com/embed/IhfXr_FjX1g?rel=0',
+                focus: 'Como defesa, dureza, sobrecarga e desconexao interna enfraquecem leveza, receptividade e vinculo.',
+                whenToWatch: 'Veja em seguida se o seu resultado mostra excesso de controle, rigidez, cobranca ou perda de leveza relacional.',
+                theme: 'Desequilibrio e defesa',
+                cta: 'Assistir etapa 2'
+            },
+            {
+                id: 'woman-out-of-essence',
+                step: 'Etapa 3',
+                title: 'Mulher fora da sua essencia',
+                url: 'https://youtu.be/ImQVwweQpB4?si=wrAIH_ogxz2Y53ni',
+                embedUrl: 'https://www.youtube-nocookie.com/embed/ImQVwweQpB4?rel=0',
+                focus: 'Sinais de desconexao emocional, afastamento da essencia e impacto na admiracao, presenca e cumplicidade.',
+                whenToWatch: 'Assista quando houver fuga emocional, oscilacao interna ou sensacao de estar vivendo fora do eixo.',
+                theme: 'Desconexao e identidade',
+                cta: 'Assistir etapa 3'
+            },
+            {
+                id: 'recover-femininity',
+                step: 'Etapa 4',
+                title: 'Recuperar feminilidade',
+                url: 'https://youtu.be/M2vInyiDPg8?si=_LHJcC33fl8jqR27',
+                embedUrl: 'https://www.youtube-nocookie.com/embed/M2vInyiDPg8?rel=0',
+                focus: 'Reconstrucao com presenca, verdade, leveza, respeito proprio e conexao mais limpa.',
+                whenToWatch: 'Feche por aqui para transformar insight em reconstrucao emocional e relacional mais madura.',
+                theme: 'Reconstrucao e integracao',
+                cta: 'Assistir etapa 4'
+            }
+        ];
+    }
+
+    getRecommendedBonusVideoId() {
+        const relationshipPatternId = this.state.result.relationshipImpact?.primaryPattern?.id;
+        const identityPatternId = this.state.result.identityProfile?.primaryPattern?.id;
+        const activePattern = relationshipPatternId || identityPatternId;
+
+        if (activePattern === 'passivity') {
+            return 'masculine-strength';
+        }
+
+        if (activePattern === 'hardness' || activePattern === 'compulsive_control') {
+            return 'loss-of-femininity';
+        }
+
+        if (activePattern === 'emotional_escape' || activePattern === 'victimization') {
+            return 'woman-out-of-essence';
+        }
+
+        return 'recover-femininity';
+    }
+
+    renderBonusTrailSection() {
+        const videos = this.getBonusTrailVideos();
+        const viewedVideos = this.state.result.bonusTrail?.viewedVideos || [];
+        const viewedCount = viewedVideos.length;
+        const recommendedId = this.getRecommendedBonusVideoId();
+
+        const introMap = {
+            'masculine-strength': 'Seu resultado pede mais estrutura, direcao e presenca. Esta trilha bonus comeca reforcando postura madura, responsabilidade pessoal e clareza de posicionamento.',
+            'loss-of-femininity': 'Seu resultado sugere observar melhor defesa, rigidez e perda de leveza. Esta trilha aprofunda esse eixo com mais contexto, sem pesar a experiencia.',
+            'woman-out-of-essence': 'Seu diagnostico aponta para desconexao interna e oscilacao emocional. Esta trilha reforca consciencia, identidade e presenca relacional com mais profundidade.',
+            'recover-femininity': 'Seu momento ja pede reconstrucao mais pratica. Esta trilha entra como reforco para consolidar leveza, verdade, presenca e conexao saudavel.'
+        };
+
+        const cardsHtml = videos.map(video => {
+            const isRecommended = video.id === recommendedId;
+            const wasViewed = viewedVideos.includes(video.id);
+
+            return `
+                <article class="bonus-video-card ${isRecommended ? 'bonus-video-card-featured' : ''}">
+                    <div class="bonus-video-topline">
+                        <div class="bonus-video-meta">
+                            <span class="bonus-video-step">${video.step}</span>
+                            <span class="bonus-video-theme">${video.theme}</span>
+                        </div>
+                        ${isRecommended ? '<span class="bonus-video-badge">Recomendado para o seu momento</span>' : ''}
+                    </div>
+                    <h3>${video.title}</h3>
+                    <p class="bonus-video-focus"><strong>Reforca:</strong> ${video.focus}</p>
+                    <p class="bonus-video-context"><strong>Quando faz mais sentido:</strong> ${video.whenToWatch}</p>
+                    ${isRecommended ? '<p class="bonus-video-highlight">Este conteudo conversa mais diretamente com o padrão que hoje apareceu com mais força no seu resultado.</p>' : ''}
+                    <div class="bonus-player-frame">
+                        <iframe
+                            src="${video.embedUrl}"
+                            title="${video.title}"
+                            loading="lazy"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin"
+                            allowfullscreen
+                        ></iframe>
+                    </div>
+                    <div class="bonus-video-actions">
+                        <a href="${video.url}" target="_blank" rel="noopener noreferrer" class="btn btn-secondary bonus-video-link" data-video-id="${video.id}">
+                            ${wasViewed ? 'Abrir novamente no YouTube' : 'Abrir no YouTube'}
+                        </a>
+                    </div>
+                </article>
+            `;
+        }).join('');
+
+        return `
+            <div class="bonus-trail-section" id="bonus-trail-section">
+                <div class="bonus-trail-header">
+                    <div>
+                        <span class="bonus-trail-eyebrow">Camada bonus de reforco</span>
+                        <h2>Trilha de aprofundamento em video</h2>
+                        <p>${introMap[recommendedId]}</p>
+                    </div>
+                    <div class="bonus-trail-progress">
+                        <span class="bonus-progress-value">${viewedCount}/${videos.length}</span>
+                        <span class="bonus-progress-label">conteudos vistos</span>
+                    </div>
+                </div>
+                <div class="bonus-trail-note">
+                    Assista dentro da propria ferramenta no ritmo que fizer mais sentido para voce. Se preferir, o YouTube continua disponivel como opcao secundaria em cada etapa.
+                </div>
+                <div class="bonus-video-grid">
+                    ${cardsHtml}
+                </div>
+            </div>
+        `;
+    }
+
+    renderBonusTrailTeaser() {
+        const videos = this.getBonusTrailVideos();
+        const recommendedId = this.getRecommendedBonusVideoId();
+        const recommendedVideo = videos.find(video => video.id === recommendedId) || videos[0];
+
+        return `
+            <div class="bonus-teaser-card">
+                <div class="bonus-teaser-copy">
+                    <span class="bonus-trail-eyebrow">Bonus disponivel</span>
+                    <h2>Voce tambem ganhou uma trilha em video</h2>
+                    <p>Se quiser aprofundar os temas do seu resultado com audio e video, a trilha bonus ja esta liberada. A sugestao inicial para o seu momento e <strong>${recommendedVideo.title}</strong>.</p>
+                </div>
+                <div class="bonus-teaser-actions">
+                    <a href="#bonus-trail-section" class="btn btn-primary">Assistir na ferramenta</a>
+                    <a href="#bonus-trail-section" class="btn btn-secondary">Ver trilha completa</a>
+                    <a href="#result-diagnostic" class="btn btn-secondary">Ler diagnostico primeiro</a>
+                </div>
+            </div>
+        `;
+    }
+
+    markBonusVideoViewed(videoId) {
+        if (!videoId) return;
+
+        const viewedVideos = this.state.result.bonusTrail?.viewedVideos || [];
+        if (viewedVideos.includes(videoId)) return;
+
+        this.updateState('result.bonusTrail.viewedVideos', [...viewedVideos, videoId]);
+
+        if (this.currentScreen === 'final-result') {
+            this.render();
+        }
+    }
+
+    getMissionFeedbackReadTime(feedbackHtml = '', missionId = 0) {
+        const plainText = `${feedbackHtml}`.replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim();
+        const wordCount = plainText ? plainText.split(' ').length : 0;
+        const baseTime = 3500;
+        const extraTime = Math.min(2500, wordCount * 45);
+        const finalMissionBonus = missionId === this.getTotalMissions() ? 500 : 0;
+
+        return Math.min(6500, baseTime + extraTime + finalMissionBonus);
+    }
+
+    prepareMissionContinueButton(missionId, xpGained, readTimeMs) {
+        const originalBtn = document.getElementById('btn-complete-mission');
+        if (!originalBtn) return;
+
+        const continueBtn = originalBtn.cloneNode(true);
+        const totalMissions = this.getTotalMissions();
+        const isFinalMission = missionId === totalMissions;
+
+        continueBtn.disabled = true;
+        continueBtn.textContent = isFinalMission
+            ? 'Lendo seu fechamento...'
+            : `Lendo seu feedback... ${Math.ceil(readTimeMs / 1000)}s`;
+
+        originalBtn.replaceWith(continueBtn);
+
+        window.setTimeout(() => {
+            continueBtn.disabled = false;
+            continueBtn.textContent = isFinalMission
+                ? 'Ver meu resultado'
+                : `Continuar jornada • +${xpGained} XP`;
+
+            continueBtn.addEventListener('click', () => {
+                if (isFinalMission) {
+                    this.updateState('result.generated', true);
+                    this.updateState('result.generatedAt', new Date().toISOString());
+                    this.navigateTo('final-result');
+                } else {
+                    this.navigateTo('journey-map');
+                }
+            }, { once: true });
+        }, readTimeMs);
+    }
+
     // Tela de resultado final
     renderFinalResult() {
         const diagnostic = this.generateDiagnosticReport();
@@ -1761,9 +2030,13 @@ class App {
                     ${diagnostic.userName ? `<p class="result-user-name">Bem-vindo(a), ${safeUserName}</p>` : ''}
                 </div>
                 
-                <div class="result-content">
+                ${this.renderBonusTrailTeaser()}
+
+                <div class="result-content" id="result-diagnostic">
                     ${diagnostic.html}
                 </div>
+
+                ${this.renderBonusTrailSection()}
                 
                 <div class="result-actions">
                     <button class="btn btn-primary" id="btn-download-pdf">📥 Salvar Relatório em PDF</button>
@@ -1794,6 +2067,41 @@ class App {
         if (downloadPdfBtn) {
             downloadPdfBtn.addEventListener('click', () => this.downloadPDF());
         }
+
+        const scrollUpBtn = document.getElementById('btn-scroll-up');
+        if (scrollUpBtn) {
+            scrollUpBtn.addEventListener('click', () => {
+                window.scrollBy({ top: -Math.round(window.innerHeight * 0.85), behavior: 'smooth' });
+            });
+        }
+
+        const scrollTopBtn = document.getElementById('btn-scroll-top');
+        if (scrollTopBtn) {
+            scrollTopBtn.addEventListener('click', () => {
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            });
+        }
+
+        const scrollDownBtn = document.getElementById('btn-scroll-down');
+        if (scrollDownBtn) {
+            scrollDownBtn.addEventListener('click', () => {
+                window.scrollBy({ top: Math.round(window.innerHeight * 0.85), behavior: 'smooth' });
+            });
+        }
+
+        const scrollBottomBtn = document.getElementById('btn-scroll-bottom');
+        if (scrollBottomBtn) {
+            scrollBottomBtn.addEventListener('click', () => {
+                window.scrollTo({ top: document.documentElement.scrollHeight, behavior: 'smooth' });
+            });
+        }
+
+        const bonusVideoLinks = document.querySelectorAll('.bonus-video-link');
+        bonusVideoLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                this.markBonusVideoViewed(link.dataset.videoId);
+            });
+        });
 
         // Botão reiniciar
         const restartBtn = document.getElementById('btn-restart');
@@ -3835,6 +4143,10 @@ class App {
         if (feedbackEl) {
             feedbackEl.classList.add('show-feedback');
         }
+
+        const readTimeMs = this.getMissionFeedbackReadTime(feedbackHtml, missionId);
+        this.prepareMissionContinueButton(missionId, xpGained, readTimeMs);
+        return;
 
         // Desabilitar botão e mudar para próxima
         const btn = document.getElementById('btn-complete-mission');

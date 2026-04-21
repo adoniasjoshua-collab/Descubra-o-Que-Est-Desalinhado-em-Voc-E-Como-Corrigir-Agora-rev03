@@ -30,6 +30,8 @@
 
 html {
     font-size: var(--font-size-base);
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
 }
 
 body {
@@ -38,6 +40,7 @@ body {
     color: var(--color-text);
     line-height: 1.6;
     overflow-x: hidden;
+    overscroll-behavior-y: none;
 }
 
 /* ===== LAYOUT ===== */
@@ -47,12 +50,114 @@ body {
     align-items: center;
     justify-content: center;
     padding: var(--spacing-md);
+    padding-bottom: 8rem;
 }
 
 .screen {
     width: 100%;
     max-width: 600px;
     animation: fadeIn 0.5s ease-in;
+}
+
+.floating-utilities {
+    position: fixed;
+    inset: auto 1.25rem 1.25rem 1.25rem;
+    z-index: 1200;
+    pointer-events: none;
+}
+
+.floating-reading-nav {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.55rem;
+    pointer-events: auto;
+}
+
+.floating-nav-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.65rem;
+    min-height: 2.85rem;
+    padding: 0.7rem 0.9rem;
+    border: 1px solid rgba(26, 26, 26, 0.08);
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.92);
+    color: var(--color-primary);
+    box-shadow: 0 12px 26px rgba(0, 0, 0, 0.08);
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.floating-nav-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 16px 32px rgba(0, 0, 0, 0.11);
+    background: #fff;
+}
+
+.floating-nav-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 1.7rem;
+    height: 1.7rem;
+    border-radius: 999px;
+    background: rgba(26, 26, 26, 0.06);
+    font-size: 0.95rem;
+    font-weight: 800;
+}
+
+.floating-nav-label {
+    font-size: 0.88rem;
+    font-weight: 700;
+}
+
+.floating-whatsapp-button {
+    position: fixed;
+    right: 1.25rem;
+    bottom: 1.25rem;
+    z-index: 1200;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.85rem 1rem 0.85rem 1.1rem;
+    border-radius: 999px;
+    background: linear-gradient(135deg, #1f8f55, #25d366);
+    color: #fff;
+    text-decoration: none;
+    box-shadow: 0 14px 30px rgba(37, 211, 102, 0.28);
+    transition: transform 0.2s ease, box-shadow 0.2s ease, opacity 0.2s ease;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.floating-whatsapp-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 18px 34px rgba(37, 211, 102, 0.34);
+}
+
+.floating-whatsapp-label {
+    font-size: 0.95rem;
+    font-weight: 700;
+    letter-spacing: 0.01em;
+}
+
+.floating-whatsapp-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 2rem;
+    height: 2rem;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.18);
+    color: #fff;
+}
+
+.floating-whatsapp-icon svg {
+    width: 1.15rem;
+    height: 1.15rem;
 }
 
 @keyframes fadeIn {
@@ -1757,6 +1862,236 @@ p {
     margin-bottom: var(--spacing-lg);
 }
 
+.bonus-teaser-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--spacing-md);
+    background:
+        radial-gradient(circle at top right, rgba(212, 175, 55, 0.14), transparent 35%),
+        linear-gradient(135deg, rgba(26, 26, 26, 0.03), rgba(212, 175, 55, 0.08));
+    border: 1px solid rgba(212, 175, 55, 0.22);
+    border-radius: 12px;
+    padding: var(--spacing-lg);
+    margin-bottom: var(--spacing-lg);
+    box-shadow: 0 16px 30px rgba(0, 0, 0, 0.04);
+}
+
+.bonus-teaser-copy h2 {
+    margin: 0 0 var(--spacing-sm) 0;
+    color: var(--color-primary);
+    font-size: 1.35rem;
+}
+
+.bonus-teaser-copy p {
+    margin: 0;
+    color: var(--color-text);
+    line-height: 1.7;
+}
+
+.bonus-teaser-actions {
+    display: flex;
+    gap: var(--spacing-sm);
+    flex-wrap: wrap;
+    justify-content: flex-end;
+}
+
+.bonus-trail-section {
+    background:
+        radial-gradient(circle at top left, rgba(212, 175, 55, 0.14), transparent 26%),
+        linear-gradient(135deg, rgba(212, 175, 55, 0.08), rgba(212, 175, 55, 0.03));
+    border: 1px solid rgba(212, 175, 55, 0.18);
+    border-radius: 14px;
+    padding: var(--spacing-lg);
+    margin-bottom: var(--spacing-lg);
+    box-shadow: 0 18px 36px rgba(0, 0, 0, 0.05);
+}
+
+.bonus-trail-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: var(--spacing-md);
+    margin-bottom: var(--spacing-md);
+}
+
+.bonus-trail-header h2 {
+    font-size: 1.4rem;
+    color: var(--color-primary);
+    margin: 0 0 var(--spacing-sm) 0;
+}
+
+.bonus-trail-header p {
+    margin: 0;
+    color: var(--color-text);
+    line-height: 1.7;
+}
+
+.bonus-trail-eyebrow {
+    display: inline-block;
+    font-size: 0.78rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--color-accent);
+    margin-bottom: var(--spacing-sm);
+}
+
+.bonus-trail-progress {
+    min-width: 140px;
+    background: rgba(255, 255, 255, 0.7);
+    border: 1px solid rgba(212, 175, 55, 0.22);
+    border-radius: 6px;
+    padding: var(--spacing-md);
+    text-align: center;
+}
+
+.bonus-progress-value {
+    display: block;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--color-accent);
+    margin-bottom: 4px;
+}
+
+.bonus-progress-label {
+    display: block;
+    font-size: 0.82rem;
+    color: var(--color-text-light);
+}
+
+.bonus-trail-note {
+    padding: var(--spacing-md);
+    background: rgba(255, 255, 255, 0.78);
+    border-left: 4px solid var(--color-accent);
+    border-radius: 8px;
+    margin-bottom: var(--spacing-md);
+    line-height: 1.7;
+    color: var(--color-text);
+}
+
+.bonus-player-frame {
+    position: relative;
+    width: 100%;
+    padding-top: 66%;
+    border-radius: 10px;
+    overflow: hidden;
+    background: #111;
+    margin-top: var(--spacing-sm);
+    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.06);
+}
+
+.bonus-player-frame iframe {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+.bonus-video-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--spacing-md);
+}
+
+.bonus-video-card {
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.98), rgba(250, 248, 242, 0.96));
+    border: 1px solid rgba(0, 0, 0, 0.06);
+    border-radius: 14px;
+    padding: calc(var(--spacing-md) + 2px);
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-sm);
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.04);
+}
+
+.bonus-video-card-featured {
+    border-color: rgba(212, 175, 55, 0.42);
+    box-shadow: 0 16px 32px rgba(212, 175, 55, 0.13);
+    position: relative;
+}
+
+.bonus-video-topline {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: var(--spacing-sm);
+    flex-wrap: wrap;
+}
+
+.bonus-video-meta {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+}
+
+.bonus-video-step,
+.bonus-video-theme,
+.bonus-video-badge {
+    display: inline-flex;
+    align-items: center;
+    min-height: 28px;
+    padding: 0.25rem 0.65rem;
+    border-radius: 999px;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.bonus-video-step {
+    background: rgba(26, 26, 26, 0.06);
+    color: var(--color-primary);
+}
+
+.bonus-video-theme {
+    background: rgba(212, 175, 55, 0.12);
+    color: #8a6b10;
+}
+
+.bonus-video-badge {
+    background: rgba(76, 175, 80, 0.12);
+    color: #2f7d32;
+}
+
+.bonus-video-card h3 {
+    margin: 0;
+    font-size: 1.24rem;
+    color: var(--color-primary);
+    line-height: 1.35;
+}
+
+.bonus-video-focus,
+.bonus-video-context {
+    margin: 0;
+    color: var(--color-text);
+    line-height: 1.7;
+}
+
+.bonus-video-highlight {
+    margin: 0;
+    padding: 0.85rem 0.95rem;
+    border-radius: 10px;
+    background: rgba(212, 175, 55, 0.1);
+    color: #72560b;
+    line-height: 1.7;
+    border: 1px solid rgba(212, 175, 55, 0.18);
+}
+
+.bonus-video-actions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--spacing-sm);
+    flex-wrap: wrap;
+    margin-top: auto;
+    padding-top: var(--spacing-xs);
+}
+
+.bonus-video-link {
+    min-width: 160px;
+}
+
 .diagnostic-section {
     background: white;
     padding: var(--spacing-md);
@@ -2083,6 +2418,11 @@ p {
     text-align: center;
 }
 
+#result-diagnostic,
+#bonus-trail-section {
+    scroll-margin-top: 1rem;
+}
+
 /* ===== RESPONSIVIDADE ===== */
 @media (max-width: 768px) {
     :root {
@@ -2094,10 +2434,34 @@ p {
 
     #app {
         padding: var(--spacing-sm);
+        padding-bottom: 8.5rem;
     }
 
     .welcome-screen {
         padding: var(--spacing-md) var(--spacing-sm);
+    }
+
+    .floating-whatsapp-button {
+        right: 0.9rem;
+        bottom: 0.9rem;
+        padding: 0.8rem 0.9rem;
+    }
+
+    .floating-utilities {
+        inset: auto 0.9rem 0.9rem 0.9rem;
+    }
+
+    .floating-reading-nav {
+        gap: 0.45rem;
+    }
+
+    .floating-nav-button {
+        min-height: 2.6rem;
+        padding: 0.65rem 0.8rem;
+    }
+
+    .floating-whatsapp-label {
+        font-size: 0.88rem;
     }
 
     .welcome-screen h1 {
@@ -2117,6 +2481,51 @@ p {
         padding: var(--spacing-md) var(--spacing-sm);
     }
 
+    .bonus-teaser-card {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .bonus-teaser-actions {
+        flex-direction: column;
+    }
+
+    .bonus-trail-header {
+        flex-direction: column;
+    }
+
+    .bonus-trail-progress {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .bonus-video-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .bonus-player-frame {
+        padding-top: 68%;
+    }
+
+    .bonus-video-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .bonus-video-link {
+        width: 100%;
+    }
+
+    .floating-nav-label {
+        display: none;
+    }
+
+    .floating-nav-button {
+        width: 2.85rem;
+        justify-content: center;
+        padding: 0.6rem;
+    }
+
     .mission-badge {
         width: 36px;
         height: 36px;
@@ -2132,7 +2541,7 @@ p {
     }
 
     .mission-view-screen {
-        padding: var(--spacing-lg) var(--spacing-sm);
+        padding: var(--spacing-lg) var(--spacing-sm) 8.5rem;
     }
 
     .mission-header-section h1 {
@@ -2251,7 +2660,7 @@ p {
     }
 
     .final-result-screen {
-        padding: var(--spacing-md);
+        padding: var(--spacing-md) var(--spacing-sm) 8.5rem;
     }
 
     .result-header h1 {
@@ -2272,6 +2681,7 @@ p {
 
     .result-actions .btn {
         min-width: auto;
+        min-height: 3.25rem;
     }
 
     .diagnostic-section {
@@ -2281,6 +2691,13 @@ p {
 
     .diagnostic-section h2 {
         font-size: 1.1rem;
+    }
+
+    .option-label,
+    .assessment-option,
+    .text-input,
+    .btn-back {
+        min-height: 3rem;
     }
 
     .closing-section {
@@ -2303,6 +2720,36 @@ p {
     .btn {
         padding: 0.75rem 1.5rem;
         font-size: 0.95rem;
+    }
+
+    .floating-whatsapp-label {
+        display: none;
+    }
+
+    .floating-whatsapp-button {
+        width: 3rem;
+        height: 3rem;
+        justify-content: center;
+        padding: 0;
+    }
+
+    .floating-utilities {
+        inset: auto 0.75rem 0.75rem 0.75rem;
+    }
+
+    .floating-reading-nav {
+        gap: 0.4rem;
+    }
+
+    .floating-nav-label {
+        display: none;
+    }
+
+    .floating-nav-button {
+        width: 2.85rem;
+        min-height: 2.85rem;
+        justify-content: center;
+        padding: 0.6rem;
     }
 
     .welcome-screen h1 {
@@ -2359,7 +2806,7 @@ p {
     }
 
     .mission-view-screen {
-        padding: var(--spacing-md) var(--spacing-sm) 60px;
+        padding: var(--spacing-md) var(--spacing-sm) 9rem;
     }
 
     .mission-header-section h1 {
@@ -2380,7 +2827,7 @@ p {
     }
 
     .option-label {
-        padding: 0.75rem;
+        padding: 0.85rem 0.75rem;
     }
 
     .option-text {
@@ -2394,6 +2841,16 @@ p {
 
     .feedback-container {
         padding: var(--spacing-sm);
+    }
+
+    .bonus-teaser-card,
+    .bonus-trail-section {
+        padding: var(--spacing-md);
+        border-radius: 12px;
+    }
+
+    .bonus-player-frame {
+        padding-top: 72%;
     }
 
     .reward-box {
