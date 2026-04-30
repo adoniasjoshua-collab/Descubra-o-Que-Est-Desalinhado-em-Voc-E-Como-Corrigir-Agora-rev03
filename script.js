@@ -100,7 +100,8 @@ const MissionContent = {
         title: 'Masculinidade e feminilidade saudáveis',
         subtitle: 'Qual é sua essência equilibrada?',
         intro: 'Saúde emocional não é ser "mais masculino" ou "mais feminino". É integrar força com vulnerabilidade, ação com presença, responsabilidade com compaixão.',
-        content: 'Todos nós temos ambas as qualidades dentro. O problema começa quando reprimimos uma ou exageramos a outra. Alguns ficam duros demais (desconectados). Outros ficam muito moles (sem ação). A maturidade é o equilíbrio.',
+        content: 'Todos nós temos ambas as qualidades dentro. Energia masculina saudável é direção, ação, estrutura, decisão e proteção. Energia feminina saudável é receptividade, sensibilidade, cuidado, intuição, leveza e abertura. O problema começa quando reprimimos uma ou exageramos a outra. Alguns ficam duros demais e desconectados. Outros ficam passivos demais e sem ação. A maturidade é integração.',
+        polarityInsight: 'Polaridade não é guerra entre homem e mulher. Pense numa bateria: polo positivo e polo negativo não são inimigos; a diferença entre eles cria circulação de energia. Nas relações, a atração costuma respirar melhor quando existe presença, diferenciação, respeito e complementaridade. Quando os dois viram controle, cobrança ou apatia, o arco de energia enfraquece.',
         questionType: 'assessment-identity',
         
         patterns: [
@@ -190,7 +191,9 @@ const MissionContent = {
             'No trabalho, ela aparece como autocensura, perfeccionismo, comparação e medo de se posicionar.',
             'Na identidade, ela enfraquece presença, respeito próprio, decisão e direção.',
             'Nas escolhas, ela pode fazer você aceitar o que combina com sua carência, e não com sua verdade.',
-            'No futuro, ela espalha dúvida sobre amor, profissão, postura e merecimento.'
+            'No futuro, ela espalha dúvida sobre amor, profissão, postura e merecimento.',
+            'A superação começa quando você para de tentar provar valor e passa a construir valor com repetição, diálogo interno e pequenas promessas cumpridas.',
+            'Prática masculina: quando o pensamento "não sou suficiente" aparecer, responda com ação: "eu sou suficiente para começar, e minha disciplina constrói meu valor".'
         ],
         question: {
             type: 'radio',
@@ -222,73 +225,73 @@ const MissionContent = {
         ],
         sections: [
             {
-                id: 'dating',
-                title: 'Namoro, atração e escolhas amorosas',
-                description: 'Olhe para o início, para a atração e para o jeito como você se posiciona quando gosta de alguém.',
+                id: 'inner_signals',
+                title: 'Sinais internos antes da reação',
+                description: 'Antes de aparecer no relacionamento, o desequilíbrio costuma aparecer dentro: ansiedade, medo, defesa ou perda de presença.',
                 items: [
                     {
-                        id: 'dating_presence_loss',
-                        text: 'Quando gosta de alguém, você se adapta demais e some da própria verdade para não perder a conexão.',
+                        id: 'inner_anxiety',
+                        text: 'Você percebe ansiedade, pressa ou medo de perder controle antes de conversar ou decidir.',
                         pattern: 'presence_loss'
                     },
                     {
-                        id: 'dating_neediness',
-                        text: 'Você percebe que ansiedade, carência ou medo de rejeição roubam sua leveza e sua atração.',
+                        id: 'inner_neediness',
+                        text: 'Você sente vontade de buscar confirmação, resposta ou aprovação para se acalmar.',
                         pattern: 'neediness'
                     },
                     {
-                        id: 'dating_unclear_value',
-                        text: 'Você percebe que está tentando ser escolhido mais do que escolhendo com clareza e respeito próprio.',
+                        id: 'inner_self_value',
+                        text: 'Você começa a duvidar do próprio valor e muda seu comportamento para ser aceito.',
                         pattern: 'self_value'
                     }
                 ],
-                question: 'Marque o que você reconhece hoje no campo amoroso:'
+                question: 'Marque o que você reconhece primeiro dentro de você:'
             },
             {
-                id: 'partnership',
-                title: 'Casamento, convivência e comunicação',
-                description: 'Olhe para a rotina, a admiração, a leveza e o jeito como vocês se tratam no dia a dia.',
+                id: 'automatic_reactions',
+                title: 'Reações automáticas que tiram sua presença',
+                description: 'Aqui o foco não é a área da vida, mas o jeito automático que aparece quando você se sente pressionado.',
                 items: [
                     {
-                        id: 'partnership_hardness',
-                        text: 'Sua dureza, defesa ou frieza têm drenado leveza, afeto e cumplicidade.',
+                        id: 'reaction_hardness',
+                        text: 'Você endurece, se fecha ou fala de um jeito mais frio do que gostaria.',
                         pattern: 'hardness'
                     },
                     {
-                        id: 'partnership_passivity',
-                        text: 'Sua passividade, indecisão ou falta de direção têm enfraquecido admiração e segurança relacional.',
+                        id: 'reaction_passivity',
+                        text: 'Você adia decisões, evita conversas ou espera o outro conduzir tudo.',
                         pattern: 'passivity'
                     },
                     {
-                        id: 'partnership_communication',
-                        text: 'Sua comunicação oscila entre se calar demais, cobrar demais ou falar sem presença e responsabilidade.',
+                        id: 'reaction_communication',
+                        text: 'Você oscila entre se calar demais, cobrar demais ou tentar vencer a conversa.',
                         pattern: 'communication'
                     }
                 ],
-                question: 'Marque os sinais que hoje pesam mais na vida a dois:'
+                question: 'Marque suas reações automáticas mais comuns:'
             },
             {
-                id: 'work',
-                title: 'Vida profissional e direção',
-                description: 'Olhe para seu posicionamento, sua autoridade e o custo de carregar o desequilíbrio interno para o trabalho.',
+                id: 'direction_and_energy',
+                title: 'Direção, energia e postura',
+                description: 'Observe como sua energia interna influencia postura, foco e capacidade de se conduzir com maturidade.',
                 items: [
                     {
-                        id: 'work_direction',
-                        text: 'Sua insegurança ou falta de direção têm enfraquecido sua autoridade e sua presença profissional.',
+                        id: 'energy_direction',
+                        text: 'Você sente que falta direção clara e isso enfraquece sua confiança para agir.',
                         pattern: 'direction'
                     },
                     {
-                        id: 'work_control',
-                        text: 'Você tenta controlar demais, carregar tudo ou compensar insegurança com rigidez.',
+                        id: 'energy_control',
+                        text: 'Você tenta compensar insegurança com controle, rigidez ou excesso de cobrança.',
                         pattern: 'control'
                     },
                     {
-                        id: 'work_contamination',
-                        text: 'Seu desequilíbrio interno já está contaminando amor e trabalho ao mesmo tempo.',
+                        id: 'energy_contamination',
+                        text: 'Você percebe que quando sai do eixo em uma área, outras áreas também perdem força.',
                         pattern: 'contamination'
                     }
                 ],
-                question: 'Marque o que hoje aparece na sua vida profissional:'
+                question: 'Marque como isso aparece na sua energia e postura:'
             }
         ],
         reward: '180 XP',
@@ -455,94 +458,243 @@ const MissionContent = {
             ]
         },
         reward: '250 XP',
-        rewardDescription: 'Jornada completada com intencionalidade'
+        rewardDescription: 'Plano de reconstrução preparado para sustentar energia e direção'
     },
     9: {
-        title: 'Direcionamento vocacional final',
-        subtitle: 'Onde sua força precisa ser investida agora?',
-        intro: 'Antes de encerrar sua jornada, vamos transformar sua percepção atual em um direcionamento vocacional inicial. Não é uma verdade absoluta e nem um teste clínico. É uma leitura prática para ajudar você a perceber para onde sua energia pode render mais agora.',
-        content: 'Seu trabalho também responde ao seu momento interno. Quando existe mais clareza, você para de se espalhar e começa a escolher melhor onde investir tempo, força e talento. A ideia aqui é simples: identificar inclinações, momento e caminhos que fazem sentido para a fase que você está vivendo.',
-        questionType: 'vocational-assessment',
+        title: 'Saúde Masculina, Energia e Autocontrole',
+        subtitle: 'Direção, presença e domínio dos impulsos',
+        intro: 'Muitos homens não estão sem potencial. Estão sem direção, repetindo hábitos no automático e perdendo energia em escolhas que não constroem futuro. Esta etapa é um chamado prático para recuperar presença, disciplina e liderança pessoal sem culpa pesada e sem promessa mágica.',
+        content: 'Energia masculina saudável não é agressividade, arrogância ou dureza. É direção, presença, responsabilidade, domínio próprio e clareza. Quando essa energia fica dispersa, o homem sente no corpo, no foco, nos relacionamentos, no trabalho e no propósito. Quando começa a se conduzir, pequenas decisões diárias viram identidade.',
+        questionType: 'masculine-energy',
+        awakening: {
+            title: 'Despertar: sair do automático',
+            text: 'Viver à deriva é acordar, reagir, se distrair, aliviar tensão e repetir o mesmo ciclo sem perceber. O ponto não é se atacar. É enxergar onde sua energia está sendo gasta sem direção.'
+        },
+        awareness: [
+            'Procrastinação e sensação de vida parada',
+            'Baixa energia, irritabilidade e excesso de distração',
+            'Falta de presença no relacionamento e na família',
+            'Queda de foco, produtividade e liderança pessoal',
+            'Sensação de estar desperdiçando força em coisas pequenas'
+        ],
+        healthyEnergy: [
+            'Direção: saber qual é o próximo movimento importante',
+            'Presença: estar inteiro no que faz e com quem ama',
+            'Disciplina: cumprir o básico mesmo sem vontade perfeita',
+            'Domínio próprio: não ser conduzido por impulso, ansiedade ou distração',
+            'Responsabilidade: parar de terceirizar a própria transformação'
+        ],
+        habits: [
+            'Sono mais regular e rotina mínima para começar e encerrar o dia',
+            'Treino de força, caminhada ou movimento físico possível para sua realidade',
+            'Sol com responsabilidade, alimentação mais limpa e hidratação',
+            'Redução de álcool, excessos e estímulos vazios que drenam foco',
+            'Controle de estresse, organização do ambiente e cuidado com corpo, mente e espiritualidade'
+        ],
+        energyLeaks: [
+            'Excesso de telas, notificações e distrações sem propósito',
+            'Busca constante por prazer imediato quando existe ansiedade ou frustração',
+            'Relações, conversas e decisões que roubam energia sem construir futuro',
+            'Promessas quebradas para si mesmo, que enfraquecem autoconfiança',
+            'Falta de objetivo claro para canalizar energia em algo maior'
+        ],
+        repetitionInsight: 'O homem se torna resultado do que repete. Pequenas decisões diárias constroem ou destroem identidade. O foco desta etapa é trocar deriva por direção, impulso por escolha e culpa por responsabilidade prática.',
+        internalReprogramming: [
+            'Eu não preciso provar valor. Eu preciso construir valor.',
+            'Minha disciplina de hoje fortalece minha identidade de amanhã.'
+        ],
+        questions: [
+            {
+                id: 'automatic',
+                text: 'Você sente que vive no automático, apenas reagindo ao dia?',
+                signal: 'drift'
+            },
+            {
+                id: 'focus30',
+                text: 'Você consegue manter foco por pelo menos 30 minutos em algo importante?',
+                signal: 'dispersed',
+                reverse: true
+            },
+            {
+                id: 'energyWaste',
+                text: 'Você tem desperdiçado energia com distrações que não constroem seu futuro?',
+                signal: 'dispersed'
+            },
+            {
+                id: 'routineConfidence',
+                text: 'Sua rotina atual enfraquece sua autoconfiança?',
+                signal: 'tired'
+            },
+            {
+                id: 'disciplineRelationships',
+                text: 'Sua falta de disciplina tem afetado sua presença nos relacionamentos?',
+                signal: 'drift'
+            },
+            {
+                id: 'impulses',
+                text: 'Você tem dificuldade de controlar impulsos quando está ansioso ou frustrado?',
+                signal: 'immediate'
+            },
+            {
+                id: 'proveValue',
+                text: 'Você sente que precisa provar valor para ser respeitado?',
+                signal: 'drift'
+            },
+            {
+                id: 'clearGoal90',
+                text: 'Você tem um objetivo claro para os próximos 90 dias?',
+                signal: 'direction',
+                reverse: true
+            },
+            {
+                id: 'bodyCare',
+                text: 'Seu corpo hoje está recebendo cuidado consistente?',
+                signal: 'tired',
+                reverse: true
+            },
+            {
+                id: 'buildBigger',
+                text: 'Você tem usado sua energia para construir algo maior que o prazer imediato?',
+                signal: 'direction',
+                reverse: true
+            }
+        ],
+        reward: '260 XP',
+        rewardDescription: 'Badge Direção Restaurada desbloqueado'
+    },
+    10: {
+        title: 'Direcionamento de Propósito e Perfil de Ação',
+        subtitle: 'Inclinações, energia e próximos passos práticos',
+        intro: 'Antes de encerrar sua jornada, vamos transformar suas respostas em uma bússola prática de reflexão. Esta ferramenta não pretende definir sua profissão, diagnosticar você ou substituir orientação especializada. É uma leitura simples para perceber inclinações, talentos percebidos, energia de ação e próximos passos coerentes com sua fase atual.',
+        content: 'Propósito ganha força quando desejo, visão, decisão e ação pequena caminham juntos. A ideia aqui é identificar que tipo de atividade combina com seu momento, onde sua energia costuma render mais e qual movimento realista pode começar nos próximos 7 dias.',
+        questionType: 'purpose-assessment',
         supportingPoints: [
-            'Direção profissional madura nasce de clareza, não de ansiedade.',
-            'Seu melhor próximo passo precisa respeitar seu momento, sua energia e o que você consegue sustentar agora.',
-            'O foco não é achar a profissão perfeita. É enxergar um eixo inicial mais coerente com você.',
-            'Use este resultado como bússola de reflexão, não como sentença.'
+            'Use este resultado como bússola de reflexão, não como sentença.',
+            'O foco não é escolher uma profissão perfeita. É perceber direção, energia e coerência prática.',
+            'Seu próximo passo precisa respeitar seu momento atual e aquilo que você consegue sustentar agora.',
+            'Clareza cresce quando você testa uma ação pequena no mundo real.'
         ],
         questions: [
             {
                 id: 'energy',
-                text: 'O que mais ativa sua energia de um jeito bom?',
+                text: 'O que mais te dá energia?',
                 options: [
-                    { id: 'lead_move', label: 'Organizar pessoas, decidir e puxar direção', profiles: ['leadership'] },
-                    { id: 'care_support', label: 'Cuidar, apoiar e fortalecer pessoas', profiles: ['care'] },
-                    { id: 'speak_connect', label: 'Falar, explicar, influenciar e conectar', profiles: ['communication'] },
-                    { id: 'deliver_execute', label: 'Executar, fazer acontecer e sustentar rotina', profiles: ['execution'] },
-                    { id: 'create_express', label: 'Criar, imaginar, dar forma e expressar ideias', profiles: ['creative'] },
-                    { id: 'rebuild_reset', label: 'Reorganizar a vida, recomeçar e colocar base no lugar', profiles: ['rebuild'] }
+                    { id: 'energy_communicator', label: 'Conversar, ensinar ou influenciar pessoas', profiles: ['communicator'] },
+                    { id: 'energy_caregiver', label: 'Cuidar, apoiar ou orientar pessoas', profiles: ['caregiver'] },
+                    { id: 'energy_executor', label: 'Organizar, executar e resolver problemas', profiles: ['executor'] },
+                    { id: 'energy_creator', label: 'Criar, imaginar e expressar ideias', profiles: ['creator'] },
+                    { id: 'energy_leader', label: 'Liderar, decidir e conduzir projetos', profiles: ['leader'] },
+                    { id: 'energy_analyst', label: 'Analisar, planejar e encontrar padrões', profiles: ['analyst'] },
+                    { id: 'energy_rebuilder', label: 'Recomeçar, aprender e reconstruir a própria rota', profiles: ['rebuilder'] }
                 ]
             },
             {
-                id: 'style',
-                text: 'Quando precisa agir, qual jeito mais combina com você?',
+                id: 'help',
+                text: 'O que as pessoas costumam pedir sua ajuda para fazer?',
                 options: [
-                    { id: 'style_lead', label: 'Assumo a frente e dou direção', profiles: ['leadership'] },
-                    { id: 'style_care', label: 'Percebo necessidades e gero acolhimento', profiles: ['care'] },
-                    { id: 'style_comm', label: 'Traduzo ideias e mobilizo pessoas', profiles: ['communication'] },
-                    { id: 'style_exec', label: 'Organizo etapas e sustento consistência', profiles: ['execution'] },
-                    { id: 'style_creative', label: 'Penso diferente e encontro novas formas', profiles: ['creative'] },
-                    { id: 'style_rebuild', label: 'Primeiro arrumo a base para depois crescer', profiles: ['rebuild'] }
+                    { id: 'help_communicator', label: 'Explicar, conversar ou melhorar uma mensagem', profiles: ['communicator'] },
+                    { id: 'help_caregiver', label: 'Escutar, acolher ou pensar numa saída humana', profiles: ['caregiver'] },
+                    { id: 'help_executor', label: 'Colocar ordem, resolver pendências ou fazer acontecer', profiles: ['executor'] },
+                    { id: 'help_creator', label: 'Ter ideias, criar algo bonito ou pensar diferente', profiles: ['creator'] },
+                    { id: 'help_leader', label: 'Decidir, assumir frente ou destravar um grupo', profiles: ['leader'] },
+                    { id: 'help_analyst', label: 'Entender dados, cenários, riscos ou padrões', profiles: ['analyst'] },
+                    { id: 'help_rebuilder', label: 'Recomeçar com calma depois de uma fase difícil', profiles: ['rebuilder'] }
                 ]
             },
             {
-                id: 'moment',
-                text: 'Seu momento hoje está pedindo mais o quê?',
+                id: 'environment',
+                text: 'Em qual ambiente você sente que rende melhor?',
                 options: [
-                    { id: 'moment_rebuild', label: 'Recomeço, estabilidade e reorganização', profiles: ['rebuild'], moment: 'rebuild' },
-                    { id: 'moment_exec', label: 'Rotina melhor, disciplina e constância', profiles: ['execution'], moment: 'develop' },
-                    { id: 'moment_care', label: 'Conexão, utilidade e presença com pessoas', profiles: ['care'], moment: 'connect' },
-                    { id: 'moment_comm', label: 'Posicionamento, exposição e comunicação', profiles: ['communication'], moment: 'express' },
-                    { id: 'moment_create', label: 'Espaço para criar e tirar ideia do papel', profiles: ['creative'], moment: 'express' },
-                    { id: 'moment_lead', label: 'Mais protagonismo, decisão e liderança', profiles: ['leadership'], moment: 'lead' }
+                    { id: 'env_communicator', label: 'Ambientes com troca, conversa e apresentação de ideias', profiles: ['communicator'] },
+                    { id: 'env_caregiver', label: 'Ambientes humanos, colaborativos e com confiança', profiles: ['caregiver'] },
+                    { id: 'env_executor', label: 'Ambientes com rotina clara, metas e processos', profiles: ['executor'] },
+                    { id: 'env_creator', label: 'Ambientes livres para criar, testar e expressar', profiles: ['creator'] },
+                    { id: 'env_leader', label: 'Ambientes com autonomia, decisão e responsabilidade', profiles: ['leader'] },
+                    { id: 'env_analyst', label: 'Ambientes com estudo, estratégia e tempo para pensar', profiles: ['analyst'] },
+                    { id: 'env_rebuilder', label: 'Ambientes seguros para aprender, recuperar base e evoluir', profiles: ['rebuilder'] }
                 ]
             },
             {
-                id: 'skills',
-                text: 'Qual habilidade você sente que já aparece em você, mesmo sem estar perfeita?',
+                id: 'lessFear',
+                text: 'O que você faria com mais frequência se tivesse menos medo?',
                 options: [
-                    { id: 'skill_lead', label: 'Tomar decisão e enxergar o todo', profiles: ['leadership'] },
-                    { id: 'skill_care', label: 'Ouvir bem e gerar confiança', profiles: ['care'] },
-                    { id: 'skill_comm', label: 'Explicar, vender ideia ou inspirar', profiles: ['communication'] },
-                    { id: 'skill_exec', label: 'Cumprir, organizar e manter padrão', profiles: ['execution'] },
-                    { id: 'skill_creative', label: 'Criar conceito, estética ou solução', profiles: ['creative'] },
-                    { id: 'skill_rebuild', label: 'Recuperar estrutura depois do caos', profiles: ['rebuild'] }
+                    { id: 'fear_communicator', label: 'Falaria mais sobre o que sei e penso', profiles: ['communicator'], risk: 'validation' },
+                    { id: 'fear_caregiver', label: 'Ajudaria pessoas sem me abandonar no processo', profiles: ['caregiver'], risk: 'boundaries' },
+                    { id: 'fear_executor', label: 'Assumiria uma rotina e entregaria com mais constância', profiles: ['executor'], risk: 'action' },
+                    { id: 'fear_creator', label: 'Mostraria minhas ideias, textos, imagens ou projetos', profiles: ['creator'], risk: 'visibility' },
+                    { id: 'fear_leader', label: 'Tomaria decisões maiores sem esperar aprovação', profiles: ['leader'], risk: 'validation' },
+                    { id: 'fear_analyst', label: 'Confiaria mais na minha leitura antes de travar na dúvida', profiles: ['analyst'], risk: 'clarity' },
+                    { id: 'fear_rebuilder', label: 'Começaria de novo sem vergonha da minha fase atual', profiles: ['rebuilder'], risk: 'confidence' }
                 ]
             },
             {
-                id: 'desire',
-                text: 'Que tipo de caminho volta na sua cabeça com frequência?',
+                id: 'problem',
+                text: 'Qual tipo de problema você gosta de resolver?',
                 options: [
-                    { id: 'desire_lead', label: 'Conduzir projetos, equipes ou decisões', profiles: ['leadership'] },
-                    { id: 'desire_care', label: 'Trabalhar ajudando pessoas de forma útil', profiles: ['care'] },
-                    { id: 'desire_comm', label: 'Viver de comunicação, influência ou ensino', profiles: ['communication'] },
-                    { id: 'desire_exec', label: 'Construir algo sólido com método e consistência', profiles: ['execution'] },
-                    { id: 'desire_creative', label: 'Expressar ideias, estética ou criatividade', profiles: ['creative'] },
-                    { id: 'desire_rebuild', label: 'Encontrar um recomeço mais coerente para minha vida', profiles: ['rebuild'] }
+                    { id: 'problem_communicator', label: 'Falta de clareza, conexão ou entendimento entre pessoas', profiles: ['communicator'] },
+                    { id: 'problem_caregiver', label: 'Pessoas perdidas, sobrecarregadas ou precisando de apoio', profiles: ['caregiver'] },
+                    { id: 'problem_executor', label: 'Bagunça, atraso, falta de método ou falta de entrega', profiles: ['executor'] },
+                    { id: 'problem_creator', label: 'Ideias sem forma, projetos sem identidade ou soluções sem vida', profiles: ['creator'] },
+                    { id: 'problem_leader', label: 'Falta de direção, decisão ou responsabilidade', profiles: ['leader'] },
+                    { id: 'problem_analyst', label: 'Cenários confusos, padrões escondidos ou decisões sem critério', profiles: ['analyst'] },
+                    { id: 'problem_rebuilder', label: 'Fases de transição, recomeços e reconstrução de base', profiles: ['rebuilder'] }
                 ]
             },
             {
-                id: 'clarity',
-                text: 'Qual frase descreve melhor seu grau de clareza hoje?',
+                id: 'skillToDevelop',
+                text: 'Que habilidade você sente que precisa desenvolver agora?',
                 options: [
-                    { id: 'clarity_high', label: 'Já sei mais ou menos para onde quero ir e preciso estruturar melhor', clarity: 'alta', profiles: ['execution', 'leadership'] },
-                    { id: 'clarity_mid', label: 'Tenho pistas boas, mas ainda preciso testar e ganhar confiança', clarity: 'media', profiles: ['communication', 'creative'] },
-                    { id: 'clarity_low', label: 'Ainda estou me reorganizando e preciso de direção inicial', clarity: 'baixa', profiles: ['rebuild'] },
-                    { id: 'clarity_people', label: 'Sei que meu caminho passa por gente, conexão e utilidade', clarity: 'media', profiles: ['care'] }
+                    { id: 'skill_communicator', label: 'Comunicar com mais clareza e coragem', profiles: ['communicator'], skill: 'comunicação clara e posicionamento' },
+                    { id: 'skill_caregiver', label: 'Acolher sem assumir o peso de todo mundo', profiles: ['caregiver'], skill: 'limites saudáveis no cuidado' },
+                    { id: 'skill_executor', label: 'Criar rotina, método e consistência', profiles: ['executor'], skill: 'organização e constância' },
+                    { id: 'skill_creator', label: 'Tirar ideias do papel e mostrar mais meu trabalho', profiles: ['creator'], skill: 'expressão criativa com entrega' },
+                    { id: 'skill_leader', label: 'Decidir, priorizar e conduzir com firmeza', profiles: ['leader'], skill: 'decisão e liderança prática' },
+                    { id: 'skill_analyst', label: 'Planejar melhor sem ficar parado na análise', profiles: ['analyst'], skill: 'estratégia com ação' },
+                    { id: 'skill_rebuilder', label: 'Reorganizar minha base emocional, rotina e confiança', profiles: ['rebuilder'], skill: 'reconstrução de base e autoconfiança' }
+                ]
+            },
+            {
+                id: 'currentPhrase',
+                text: 'Qual frase combina mais com seu momento atual?',
+                options: [
+                    { id: 'phrase_communicator', label: 'Minha voz precisa ocupar mais espaço com verdade.', profiles: ['communicator'], moment: 'express' },
+                    { id: 'phrase_caregiver', label: 'Eu quero ser útil sem me perder de mim.', profiles: ['caregiver'], moment: 'connect' },
+                    { id: 'phrase_executor', label: 'Eu preciso transformar intenção em rotina.', profiles: ['executor'], moment: 'develop' },
+                    { id: 'phrase_creator', label: 'Minhas ideias precisam ganhar forma no mundo.', profiles: ['creator'], moment: 'express' },
+                    { id: 'phrase_leader', label: 'Eu preciso parar de adiar decisões importantes.', profiles: ['leader'], moment: 'lead' },
+                    { id: 'phrase_analyst', label: 'Eu vejo padrões, mas preciso simplificar a ação.', profiles: ['analyst'], moment: 'clarify' },
+                    { id: 'phrase_rebuilder', label: 'Eu estou reconstruindo base antes de acelerar.', profiles: ['rebuilder'], moment: 'rebuild' }
+                ]
+            },
+            {
+                id: 'drain',
+                text: 'O que mais drena sua energia hoje?',
+                options: [
+                    { id: 'drain_communicator', label: 'Guardar minha voz por medo de julgamento', profiles: ['communicator'], risk: 'validation' },
+                    { id: 'drain_caregiver', label: 'Cuidar demais e receber pouco apoio', profiles: ['caregiver'], risk: 'boundaries' },
+                    { id: 'drain_executor', label: 'Começar e parar sem concluir o básico', profiles: ['executor'], risk: 'action' },
+                    { id: 'drain_creator', label: 'Ter ideias e não mostrar nada por insegurança', profiles: ['creator'], risk: 'visibility' },
+                    { id: 'drain_leader', label: 'Carregar tudo ou tentar controlar cada detalhe', profiles: ['leader'], risk: 'control' },
+                    { id: 'drain_analyst', label: 'Pensar demais e decidir de menos', profiles: ['analyst'], risk: 'clarity' },
+                    { id: 'drain_rebuilder', label: 'Comparar minha fase atual com a vida dos outros', profiles: ['rebuilder'], risk: 'confidence' }
+                ]
+            },
+            {
+                id: 'nextStep',
+                text: 'Qual próximo passo parece mais realista para os próximos 7 dias?',
+                options: [
+                    { id: 'next_communicator', label: 'Criar uma mensagem, conversa, texto, vídeo ou aula curta', profiles: ['communicator'], action: 'Produza uma pequena mensagem, vídeo, texto ou conversa guiada nos próximos 7 dias.' },
+                    { id: 'next_caregiver', label: 'Apoiar alguém com limite claro e sem se abandonar', profiles: ['caregiver'], action: 'Ofereça apoio a uma pessoa, mas defina antes qual limite você vai respeitar.' },
+                    { id: 'next_executor', label: 'Organizar uma lista simples e concluir uma pendência importante', profiles: ['executor'], action: 'Escolha uma pendência, divida em três passos e conclua o primeiro bloco nesta semana.' },
+                    { id: 'next_creator', label: 'Criar uma pequena amostra de ideia, arte, texto ou projeto', profiles: ['creator'], action: 'Crie uma amostra pequena e visível de uma ideia, sem esperar ficar perfeita.' },
+                    { id: 'next_leader', label: 'Tomar uma decisão prática e comunicar com clareza', profiles: ['leader'], action: 'Escolha uma decisão pendente, defina o critério e comunique o próximo movimento.' },
+                    { id: 'next_analyst', label: 'Montar um plano simples com prioridade, prazo e primeiro teste', profiles: ['analyst'], action: 'Monte um plano de uma página com prioridade, prazo e um teste pequeno para executar.' },
+                    { id: 'next_rebuilder', label: 'Reorganizar rotina, ambiente ou base emocional com calma', profiles: ['rebuilder'], action: 'Escolha um ponto de base para reorganizar: sono, agenda, ambiente, finanças ou energia.' }
                 ]
             }
         ],
         reward: '180 XP',
-        rewardDescription: 'Direcionamento vocacional inicial integrado ao seu plano final'
+        rewardDescription: 'Direcionamento de propósito integrado ao seu plano final'
     }
 };
 
@@ -555,7 +707,8 @@ const MISSION_XP = {
     6: 190,
     7: 220,
     8: 250,
-    9: 180
+    9: 260,
+    10: 180
 };
 
 // ===== GERENCIADOR DE ESTADO =====
@@ -568,13 +721,17 @@ const StateManager = {
             user: {
                 startedAt: new Date().toISOString(),
                 lastAccessAt: new Date().toISOString(),
-                name: null
+                name: null,
+                relationshipStatus: 'single'
             },
             progress: {
                 currentMission: 0,
                 completedMissions: [],
                 totalProgress: 0
             },
+            purposeProfile: null,
+            purposeSecondaryProfile: null,
+            purposeActionPlan: null,
             missions: {
                 1: { id: 1, title: 'Entendendo seu momento', completed: false, startedAt: null },
                 2: { id: 2, title: 'As 6 necessidades humanas', completed: false, startedAt: null },
@@ -584,14 +741,16 @@ const StateManager = {
                 6: { id: 6, title: 'Retrato relacional prático', completed: false, startedAt: null },
                 7: { id: 7, title: 'Poder pessoal e autoconfiança', completed: false, startedAt: null },
                 8: { id: 8, title: 'Plano de reconstrução', completed: false, startedAt: null },
-                9: { id: 9, title: 'Direcionamento vocacional final', completed: false, startedAt: null }
+                9: { id: 9, title: 'Saúde Masculina, Energia e Autocontrole', completed: false, startedAt: null },
+                10: { id: 10, title: 'Direcionamento de Propósito e Perfil de Ação', completed: false, startedAt: null }
             },
             answers: {},
             badges: {
                 firstStep: false,
                 halfway: false,
                 completed: false,
-                consistency: false
+                consistency: false,
+                directionRestored: false
             },
             result: {
                 generated: false,
@@ -603,7 +762,12 @@ const StateManager = {
                 relationshipAwareness: null,
                 relationshipImpact: null,
                 microPlan: null,
+                masculineEnergy: null,
                 vocationalDirection: null,
+                purposeDirection: null,
+                purposeProfile: null,
+                purposeSecondaryProfile: null,
+                purposeActionPlan: null,
                 bonusTrail: {
                     viewedVideos: []
                 }
@@ -687,9 +851,12 @@ const StateManager = {
             && savedState.missions?.[8]?.title === 'Direcionamento vocacional final';
 
         if (isLegacyEightMissionFlow) {
-            const completedMissions = (merged.progress?.completedMissions || []).map(id => id >= 5 ? id + 1 : id);
+            const completedMissions = (merged.progress?.completedMissions || []).map(id => {
+                if (id === 8) return 10;
+                return id >= 5 ? id + 1 : id;
+            });
             const currentMission = (merged.progress?.currentMission || 0) >= 5
-                ? merged.progress.currentMission + 1
+                ? (merged.progress.currentMission === 8 ? 10 : merged.progress.currentMission + 1)
                 : (merged.progress?.currentMission || 0);
 
             merged.missions = {
@@ -712,9 +879,12 @@ const StateManager = {
                     title: defaultState.missions[8].title
                 },
                 9: {
-                    ...(savedState.missions?.[8] || defaultState.missions[9]),
-                    id: 9,
-                    title: defaultState.missions[9].title
+                    ...defaultState.missions[9]
+                },
+                10: {
+                    ...(savedState.missions?.[8] || defaultState.missions[10]),
+                    id: 10,
+                    title: defaultState.missions[10].title
                 }
             };
 
@@ -723,7 +893,7 @@ const StateManager = {
             };
 
             if (savedState.answers?.mission_8) {
-                merged.answers.mission_9 = savedState.answers.mission_8;
+                merged.answers.mission_10 = savedState.answers.mission_8;
                 delete merged.answers.mission_8;
             }
 
@@ -749,9 +919,54 @@ const StateManager = {
             };
         }
 
+        const isPurposeNineFlow = !savedState.missions?.[10]
+            && savedState.missions?.[9]
+            && savedState.missions?.[9]?.title !== defaultState.missions[9].title;
+
+        if (isPurposeNineFlow) {
+            const completedMissions = (merged.progress?.completedMissions || []).map(id => id >= 9 ? id + 1 : id);
+            const currentMission = (merged.progress?.currentMission || 0) >= 9
+                ? merged.progress.currentMission + 1
+                : (merged.progress?.currentMission || 0);
+
+            merged.missions = {
+                ...defaultState.missions,
+                ...(savedState.missions || {}),
+                9: {
+                    ...defaultState.missions[9],
+                    id: 9,
+                    title: defaultState.missions[9].title
+                },
+                10: {
+                    ...(savedState.missions?.[9] || defaultState.missions[10]),
+                    id: 10,
+                    title: defaultState.missions[10].title
+                }
+            };
+
+            merged.answers = {
+                ...(savedState.answers || {})
+            };
+
+            if (savedState.answers?.mission_9) {
+                merged.answers.mission_10 = savedState.answers.mission_9;
+                delete merged.answers.mission_9;
+            }
+
+            merged.progress = {
+                ...merged.progress,
+                currentMission,
+                completedMissions
+            };
+        }
+
         const totalMissions = Object.keys(defaultState.missions).length;
         if (merged.progress.currentMission > totalMissions) {
             merged.progress.currentMission = totalMissions;
+        }
+
+        if (!merged.user.relationshipStatus) {
+            merged.user.relationshipStatus = 'single';
         }
 
         Object.keys(defaultState.missions).forEach(missionId => {
@@ -958,6 +1173,7 @@ class App {
     // Tela de boas-vindas
     renderWelcomeScreen() {
         const safeName = this.escapeHtml(this.state.user.name);
+        const currentStatus = this.state.user.relationshipStatus || 'single';
         return `
             <div class="screen welcome-screen">
                 <h1>Despertar Relacionamentos</h1>
@@ -974,6 +1190,21 @@ class App {
                     maxlength="80"
                     value="${safeName}"
                 >
+                <div class="relationship-status-select" role="radiogroup" aria-label="Status relacional">
+                    <p class="relationship-status-title">Qual seu momento relacional?</p>
+                    <label class="relationship-status-option ${currentStatus === 'single' ? 'selected' : ''}">
+                        <input type="radio" name="relationship-status" value="single" ${currentStatus === 'single' ? 'checked' : ''}>
+                        <span>Solteiro</span>
+                    </label>
+                    <label class="relationship-status-option ${currentStatus === 'married' ? 'selected' : ''}">
+                        <input type="radio" name="relationship-status" value="married" ${currentStatus === 'married' ? 'checked' : ''}>
+                        <span>Casado ou em relação</span>
+                    </label>
+                    <label class="relationship-status-option ${currentStatus === 'divorced' ? 'selected' : ''}">
+                        <input type="radio" name="relationship-status" value="divorced" ${currentStatus === 'divorced' ? 'checked' : ''}>
+                        <span>Divorciado ou separado</span>
+                    </label>
+                </div>
                 <button class="btn btn-primary" id="btn-start">Começar jornada</button>
             </div>
         `;
@@ -1064,7 +1295,8 @@ class App {
             firstStep: { name: 'Primeiro Passo', emoji: '🚀', desc: 'Iniciou sua jornada' },
             halfway: { name: 'Meio do Caminho', emoji: '⚡', desc: '50% concluído' },
             completed: { name: 'Jornada Completa', emoji: '✨', desc: 'Todas as missões' },
-            consistency: { name: 'Consistência', emoji: '🔥', desc: 'Reabrir após 7 dias' }
+            consistency: { name: 'Consistência', emoji: '🔥', desc: 'Reabrir após 7 dias' },
+            directionRestored: { name: 'Direção Restaurada', emoji: '🧭', desc: 'Concluiu saúde masculina e autocontrole' }
         };
 
         const totalBadges = Object.keys(badges).length;
@@ -1072,7 +1304,7 @@ class App {
         const unlockedBadges = Object.entries(badges)
             .filter(([_, unlocked]) => unlocked)
             .map(([key, _]) => {
-                const data = badgeData[key];
+                const data = badgeData[key] || { name: key, emoji: '•', desc: key };
                 return `<div class="badge-item-container" title="${data.desc}">
                     <span class="badge-item">${data.emoji}</span>
                     <span class="badge-name">${data.name}</span>
@@ -1083,7 +1315,7 @@ class App {
         const lockedBadges = Object.entries(badges)
             .filter(([_, unlocked]) => !unlocked)
             .map(([key, _]) => {
-                const data = badgeData[key];
+                const data = badgeData[key] || { name: key, emoji: '•', desc: key };
                 return `<div class="badge-item-container locked" title="${data.desc}">
                     <span class="badge-item locked">○</span>
                 </div>`;
@@ -1133,7 +1365,9 @@ class App {
             contentHtml = this.renderMissionRelationshipImpactAssessment(missionData, currentMissionId);
         } else if (missionData.questionType === 'action-plan') {
             contentHtml = this.renderActionPlanAssessment(missionData, currentMissionId);
-        } else if (missionData.questionType === 'vocational-assessment') {
+        } else if (missionData.questionType === 'masculine-energy') {
+            contentHtml = this.renderMasculineEnergyAssessment(missionData, currentMissionId);
+        } else if (missionData.questionType === 'purpose-assessment' || missionData.questionType === 'vocational-assessment') {
             contentHtml = this.renderVocationalAssessment(missionData, currentMissionId);
         } else {
             const questionHtml = this.renderQuestion(missionData.question, currentMissionId);
@@ -1201,6 +1435,10 @@ class App {
 
             <div class="mission-content-section">
                 <p class="mission-body-text">${missionData.content}</p>
+                <div class="relationship-insight-box">
+                    <p class="relationship-insight-title">Polaridade saudável</p>
+                    <p class="relationship-insight-text">${missionData.polarityInsight}</p>
+                </div>
             </div>
 
             <div class="mission-interaction-section">
@@ -1610,6 +1848,110 @@ class App {
         `;
     }
 
+    renderMasculineEnergyAssessment(missionData, missionId) {
+        const awarenessHtml = missionData.awareness.map(item => `<li>${item}</li>`).join('');
+        const healthyEnergyHtml = missionData.healthyEnergy.map(item => `<li>${item}</li>`).join('');
+        const habitsHtml = missionData.habits.map(item => `<li>${item}</li>`).join('');
+        const leaksHtml = missionData.energyLeaks.map(item => `<li>${item}</li>`).join('');
+        const reprogrammingHtml = missionData.internalReprogramming
+            .map(phrase => `<div class="masculine-affirmation">"${phrase}"</div>`)
+            .join('');
+        const questionsHtml = missionData.questions
+            .map(question => this.renderMasculineEnergyQuestion(question, missionId))
+            .join('');
+
+        return `
+            <div class="mission-intro-section">
+                <p class="mission-intro-text">${missionData.intro}</p>
+            </div>
+
+            <div class="mission-content-section">
+                <p class="mission-body-text">${missionData.content}</p>
+                <div class="masculine-module-grid">
+                    <div class="relationship-insight-box masculine-module-card">
+                        <p class="relationship-insight-title">${missionData.awakening.title}</p>
+                        <p class="relationship-insight-text">${missionData.awakening.text}</p>
+                    </div>
+                    <div class="relationship-insight-box masculine-module-card">
+                        <p class="relationship-insight-title">Consciência prática</p>
+                        <ul class="mission-points-list">${awarenessHtml}</ul>
+                    </div>
+                    <div class="relationship-insight-box masculine-module-card">
+                        <p class="relationship-insight-title">Energia masculina saudável</p>
+                        <ul class="mission-points-list">${healthyEnergyHtml}</ul>
+                    </div>
+                    <div class="relationship-insight-box masculine-module-card">
+                        <p class="relationship-insight-title">Saúde masculina no cotidiano</p>
+                        <p class="relationship-insight-text">Estes hábitos não prometem resultado hormonal ou mudança garantida. Eles podem apoiar uma vida mais saudável, mais energia e melhor autocontrole.</p>
+                        <ul class="mission-points-list">${habitsHtml}</ul>
+                    </div>
+                    <div class="relationship-insight-box masculine-module-card">
+                        <p class="relationship-insight-title">Desperdício de energia</p>
+                        <ul class="mission-points-list">${leaksHtml}</ul>
+                    </div>
+                    <div class="relationship-insight-box masculine-module-card">
+                        <p class="relationship-insight-title">Lei da repetição</p>
+                        <p class="relationship-insight-text">${missionData.repetitionInsight}</p>
+                        <div class="masculine-affirmations">${reprogrammingHtml}</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mission-interaction-section">
+                <p class="action-plan-instruction">Responda pensando na sua rotina real dos últimos 15 dias. Não é para se culpar; é para ganhar direção.</p>
+                <div class="purpose-assessment-progress" aria-live="polite">
+                    <div class="purpose-progress-copy">
+                        <span id="masculine-progress-count">0/${missionData.questions.length} respondidas</span>
+                        <span>Diagnóstico de energia</span>
+                    </div>
+                    <div class="mini-progress-bar">
+                        <div class="mini-progress-fill" id="masculine-progress-fill" style="width: 0%"></div>
+                    </div>
+                </div>
+                <div class="assessment-container" id="masculine-energy-container">
+                    ${questionsHtml}
+                </div>
+
+                <div class="feedback-container" id="feedback-container" style="display: none;">
+                    <div class="feedback-message" id="feedback-message"></div>
+                    <div class="reward-display" id="reward-display"></div>
+                </div>
+
+                <button class="btn btn-primary btn-complete-mission" id="btn-complete-mission">
+                    Revelar meu perfil de energia
+                </button>
+            </div>
+        `;
+    }
+
+    renderMasculineEnergyQuestion(question, missionId) {
+        const questionId = `mission_${missionId}_${question.id}`;
+        const options = [
+            { value: 1, label: 'Quase nunca' },
+            { value: 2, label: 'Às vezes' },
+            { value: 3, label: 'Frequentemente' },
+            { value: 4, label: 'Muito presente' }
+        ];
+        const optionsHtml = options.map(option => `
+            <label class="scale-item masculine-scale-item">
+                <input type="radio" name="${questionId}" value="${option.value}" class="scale-input masculine-energy-input">
+                <span class="scale-label">${option.value}</span>
+                <span class="scale-desc">${option.label}</span>
+            </label>
+        `).join('');
+
+        return `
+            <div class="need-card masculine-question-card">
+                <div class="need-question">
+                    <p class="need-question-text">${question.text}</p>
+                    <div class="need-scale masculine-scale">
+                        ${optionsHtml}
+                    </div>
+                </div>
+            </div>
+        `;
+    }
+
     renderVocationalAssessment(missionData, missionId) {
         const questionsHtml = missionData.questions
             .map(question => this.renderVocationalQuestion(question, missionId))
@@ -1629,8 +1971,17 @@ class App {
             </div>
 
             <div class="mission-interaction-section">
-                <p class="action-plan-instruction">Responda com leveza e honestidade. O objetivo aqui é ganhar direção inicial, não se colocar em uma caixa.</p>
-                <div class="assessment-container" id="vocational-assessment-container">
+                <p class="action-plan-instruction">Responda com leveza e honestidade. O objetivo aqui é ganhar direção prática, não se colocar em uma caixa.</p>
+                <div class="purpose-assessment-progress" aria-live="polite">
+                    <div class="purpose-progress-copy">
+                        <span id="purpose-progress-count">0/${missionData.questions.length} respondidas</span>
+                        <span>Etapa final</span>
+                    </div>
+                    <div class="mini-progress-bar">
+                        <div class="mini-progress-fill" id="purpose-progress-fill" style="width: 0%"></div>
+                    </div>
+                </div>
+                <div class="assessment-container" id="purpose-assessment-container">
                     ${questionsHtml}
                 </div>
 
@@ -1640,7 +1991,7 @@ class App {
                 </div>
 
                 <button class="btn btn-primary btn-complete-mission" id="btn-complete-mission">
-                    Ver meu direcionamento vocacional inicial
+                    Ver meu direcionamento de propósito
                 </button>
             </div>
         `;
@@ -2057,6 +2408,16 @@ class App {
         }
 
         // Botão voltar
+        const relationshipStatusInputs = document.querySelectorAll('input[name="relationship-status"]');
+        relationshipStatusInputs.forEach(input => {
+            input.addEventListener('change', () => {
+                relationshipStatusInputs.forEach(item => {
+                    const option = item.closest('.relationship-status-option');
+                    if (option) option.classList.toggle('selected', item.checked);
+                });
+            });
+        });
+
         const backBtn = document.getElementById('btn-back');
         if (backBtn) {
             backBtn.addEventListener('click', () => this.navigateTo('journey-map'));
@@ -2128,11 +2489,27 @@ class App {
         const missionId = this.state.progress.currentMission;
         const missionData = MissionContent[missionId];
         
-        if (missionData && missionData.questionType !== 'assessment' && missionData.questionType !== 'assessment-needs' && missionData.questionType !== 'assessment-identity' && missionData.questionType !== 'relationship-awareness' && missionData.questionType !== 'relationship-impact' && missionData.questionType !== 'action-plan' && missionData.questionType !== 'vocational-assessment') {
+        if (missionData && missionData.questionType !== 'assessment' && missionData.questionType !== 'assessment-needs' && missionData.questionType !== 'assessment-identity' && missionData.questionType !== 'relationship-awareness' && missionData.questionType !== 'relationship-impact' && missionData.questionType !== 'action-plan' && missionData.questionType !== 'masculine-energy' && missionData.questionType !== 'purpose-assessment' && missionData.questionType !== 'vocational-assessment') {
             const optionInputs = document.querySelectorAll('.option-input');
             optionInputs.forEach(input => {
                 input.addEventListener('change', () => this.showFeedback());
             });
+        }
+
+        if (missionData?.questionType === 'masculine-energy') {
+            const scaleInputs = document.querySelectorAll('.masculine-energy-input');
+            scaleInputs.forEach(input => {
+                input.addEventListener('change', () => this.updateMasculineEnergyProgress());
+            });
+            this.updateMasculineEnergyProgress();
+        }
+
+        if (missionData?.questionType === 'purpose-assessment') {
+            const optionInputs = document.querySelectorAll('.option-input');
+            optionInputs.forEach(input => {
+                input.addEventListener('change', () => this.updatePurposeAssessmentProgress());
+            });
+            this.updatePurposeAssessmentProgress();
         }
 
         // Listeners especiais para missão de plano de ação
@@ -2152,6 +2529,54 @@ class App {
                     }
                 });
             });
+        }
+    }
+
+    updatePurposeAssessmentProgress() {
+        const missionId = this.state.progress.currentMission;
+        const missionData = MissionContent[missionId];
+        if (!missionData?.questions) return;
+
+        const answeredCount = missionData.questions.filter(question => {
+            const questionId = `mission_${missionId}_${question.id}`;
+            return Boolean(document.querySelector(`input[name="${questionId}"]:checked`));
+        }).length;
+
+        const total = missionData.questions.length;
+        const percent = total ? Math.round((answeredCount / total) * 100) : 0;
+        const countEl = document.getElementById('purpose-progress-count');
+        const fillEl = document.getElementById('purpose-progress-fill');
+
+        if (countEl) {
+            countEl.textContent = `${answeredCount}/${total} respondidas`;
+        }
+
+        if (fillEl) {
+            fillEl.style.width = `${percent}%`;
+        }
+    }
+
+    updateMasculineEnergyProgress() {
+        const missionId = this.state.progress.currentMission;
+        const missionData = MissionContent[missionId];
+        if (!missionData?.questions) return;
+
+        const answeredCount = missionData.questions.filter(question => {
+            const questionId = `mission_${missionId}_${question.id}`;
+            return Boolean(document.querySelector(`input[name="${questionId}"]:checked`));
+        }).length;
+
+        const total = missionData.questions.length;
+        const percent = total ? Math.round((answeredCount / total) * 100) : 0;
+        const countEl = document.getElementById('masculine-progress-count');
+        const fillEl = document.getElementById('masculine-progress-fill');
+
+        if (countEl) {
+            countEl.textContent = `${answeredCount}/${total} respondidas`;
+        }
+
+        if (fillEl) {
+            fillEl.style.width = `${percent}%`;
         }
     }
 
@@ -2229,13 +2654,25 @@ class App {
             return Object.keys(answers).length > 0 ? answers : null;
         }
 
-        if (missionData.questionType === 'vocational-assessment') {
+        if (missionData.questionType === 'purpose-assessment' || missionData.questionType === 'vocational-assessment') {
             const answers = {};
             missionData.questions.forEach(question => {
                 const questionId = `mission_${missionId}_${question.id}`;
                 const selected = document.querySelector(`input[name="${questionId}"]:checked`);
                 if (selected) {
                     answers[question.id] = selected.value;
+                }
+            });
+            return Object.keys(answers).length === missionData.questions.length ? answers : null;
+        }
+
+        if (missionData.questionType === 'masculine-energy') {
+            const answers = {};
+            missionData.questions.forEach(question => {
+                const questionId = `mission_${missionId}_${question.id}`;
+                const selected = document.querySelector(`input[name="${questionId}"]:checked`);
+                if (selected) {
+                    answers[question.id] = parseInt(selected.value, 10);
                 }
             });
             return Object.keys(answers).length === missionData.questions.length ? answers : null;
@@ -2318,18 +2755,130 @@ class App {
         }
     }
 
+    getRelationshipStatusLabel(status = this.state.user.relationshipStatus) {
+        const labels = {
+            single: 'solteiro',
+            married: 'casado ou em relação',
+            divorced: 'divorciado ou separado'
+        };
+        return labels[status] || 'em momento relacional não informado';
+    }
+
+    getNeedResponseBank(status = this.state.user.relationshipStatus) {
+        const base = {
+            certainty: {
+                reading: 'Certeza pede previsibilidade emocional, rotina mínima e acordos claros consigo mesmo.',
+                action: 'Defina um ritual fixo de começo ou fim de dia e cumpra por 7 dias.'
+            },
+            variety: {
+                reading: 'Variedade pede novidade saudável, não fuga. O ponto é oxigenar a vida sem sabotar estabilidade.',
+                action: 'Escolha uma experiência simples e limpa nesta semana: lugar novo, atividade nova ou conversa diferente.'
+            },
+            significance: {
+                reading: 'Significância pede sentir que sua presença importa sem virar necessidade de aplauso.',
+                action: 'Faça uma entrega visível e útil sem buscar validação imediata.'
+            },
+            connection: {
+                reading: 'Conexão pede presença real, escuta e coragem para sair da armadura.',
+                action: 'Tenha uma conversa honesta de 15 minutos sem celular e sem tentar vencer o outro.'
+            },
+            growth: {
+                reading: 'Crescimento pede aprendizado aplicado, não acúmulo de conteúdo.',
+                action: 'Escolha uma habilidade e pratique por 20 minutos em três dias desta semana.'
+            },
+            contribution: {
+                reading: 'Contribuição pede usar sua força para servir, orientar ou melhorar algo ao seu redor.',
+                action: 'Ajude alguém de forma concreta, com limite claro e sem virar salvador.'
+            }
+        };
+
+        const byStatus = {
+            single: {
+                certainty: {
+                    reading: 'Como solteiro, certeza não precisa vir de alguém te escolher. Ela começa em rotina, autocontrole e clareza do tipo de relação que você aceita construir.',
+                    action: 'Escreva três critérios de relação saudável e uma atitude sua que precisa combinar com esses critérios.'
+                },
+                variety: {
+                    reading: 'Como solteiro, variedade pode virar dispersão se você busca estímulo para fugir de solidão ou ansiedade.',
+                    action: 'Troque um estímulo vazio por uma experiência social ou física que fortaleça sua autoestima.'
+                },
+                significance: {
+                    reading: 'Como solteiro, significância pode aparecer como desejo de provar valor, conquistar atenção ou parecer mais forte do que se sente.',
+                    action: 'Faça uma ação de valor sem postar, contar ou esperar reação: construa valor em silêncio por um dia.'
+                },
+                connection: {
+                    reading: 'Como solteiro, conexão pede abertura sem carência: se aproximar sem abandonar seus limites.',
+                    action: 'Chame alguém para uma conversa real e pratique presença, não performance.'
+                }
+            },
+            married: {
+                certainty: {
+                    reading: 'Numa relação, certeza cresce com acordos, rotina emocional e previsibilidade de presença, não com controle do outro.',
+                    action: 'Combine um pequeno acordo de rotina ou comunicação e cumpra sua parte por 7 dias.'
+                },
+                variety: {
+                    reading: 'Numa relação, variedade saudável protege leveza. Sem novidade, a convivência pode virar administração de problemas.',
+                    action: 'Planeje uma experiência simples a dois sem tela e sem falar só de pendências.'
+                },
+                significance: {
+                    reading: 'Numa relação, significância madura não é mandar mais ou ser obedecido. É ser respeitável pela postura que você sustenta.',
+                    action: 'Assuma uma responsabilidade concreta em casa ou na relação sem esperar cobrança.'
+                },
+                connection: {
+                    reading: 'Numa relação, conexão pede presença diária. Muitas vezes o amor não acaba; ele fica sem atenção de qualidade.',
+                    action: 'Faça uma pergunta honesta ao parceiro e escute a resposta inteira antes de explicar seu lado.'
+                },
+                contribution: {
+                    reading: 'Numa relação, contribuição aparece em serviço, proteção emocional e liderança calma do ambiente.',
+                    action: 'Escolha uma atitude que reduza peso do outro sem se colocar como vítima.'
+                }
+            },
+            divorced: {
+                certainty: {
+                    reading: 'Depois de uma separação, certeza precisa ser reconstruída por dentro: rotina, finanças, casa, corpo e direção emocional.',
+                    action: 'Organize um ponto de base que esteja trazendo instabilidade: agenda, ambiente, finanças ou sono.'
+                },
+                variety: {
+                    reading: 'Depois de uma separação, variedade pode ser recomeço ou fuga. O filtro é simples: isso me reconstrói ou só me anestesia?',
+                    action: 'Escolha uma novidade que fortaleça sua vida, não apenas preencha vazio.'
+                },
+                significance: {
+                    reading: 'Depois de uma separação, significância pode virar tentativa de provar que está bem. Reconstrução real é mais forte que aparência.',
+                    action: 'Faça uma ação de reconstrução que ninguém precisa ver: treino, organização, estudo ou decisão prática.'
+                },
+                connection: {
+                    reading: 'Depois de uma separação, conexão pede cuidado: abrir espaço para vínculo sem repetir pressa, defesa ou comparação.',
+                    action: 'Converse com alguém confiável sobre o que aprendeu, sem atacar o passado e sem se diminuir.'
+                },
+                growth: {
+                    reading: 'Depois de uma separação, crescimento é transformar dor em maturidade, não em cinismo.',
+                    action: 'Escreva três padrões que você não quer repetir e uma atitude nova para cada um.'
+                }
+            }
+        };
+
+        return {
+            ...base,
+            ...(byStatus[status] || {})
+        };
+    }
+
     // Analisar necessidades da Missão 2
     calculateMission2Needs(answers) {
         if (!answers || typeof answers !== 'object') return null;
 
         const needsAnalysis = {};
         const missionData = MissionContent[2];
+        const relationshipStatus = this.state.user.relationshipStatus || 'single';
+        const responseBank = this.getNeedResponseBank(relationshipStatus);
 
         // Criar map de scores
         missionData.needs.forEach(need => {
             needsAnalysis[need.id] = {
                 score: answers[need.id] || 0,
-                title: need.title
+                title: need.title,
+                personalizedReading: responseBank[need.id]?.reading || '',
+                personalizedAction: responseBank[need.id]?.action || ''
             };
         });
 
@@ -2341,13 +2890,18 @@ class App {
         const topThree = sorted.map(([id, data]) => ({
             id,
             title: data.title,
-            score: data.score
+            score: data.score,
+            personalizedReading: data.personalizedReading,
+            personalizedAction: data.personalizedAction
         }));
 
         return {
             allNeeds: needsAnalysis,
             topThree: topThree,
-            averageScore: Object.values(needsAnalysis).reduce((sum, n) => sum + n.score, 0) / 6
+            averageScore: Object.values(needsAnalysis).reduce((sum, n) => sum + n.score, 0) / 6,
+            relationshipStatus,
+            relationshipStatusLabel: this.getRelationshipStatusLabel(relationshipStatus),
+            personalizedActions: topThree.map(need => need.personalizedAction).filter(Boolean)
         };
     }
 
@@ -2355,29 +2909,33 @@ class App {
     generateMission2Feedback(needsAnalysis) {
         const topNeeds = needsAnalysis.topThree.map(n => `${n.title} (${n.score}/5)`).join(' • ');
         const average = needsAnalysis.averageScore.toFixed(1);
+        const statusLabel = needsAnalysis.relationshipStatusLabel || this.getRelationshipStatusLabel();
+        const primaryNeed = needsAnalysis.topThree[0] || {};
+        const personalizedReading = primaryNeed.personalizedReading || 'Seu contexto relacional ajuda a entender como essa necessidade aparece na prática.';
+        const personalizedAction = primaryNeed.personalizedAction || 'Escolha uma ação pequena e coerente para praticar nos próximos 7 dias.';
 
         if (average >= 3.5) {
             return {
                 level: 'alto',
-                title: 'Deficiência Severa de Necessidades',
-                message: `Você está numa situação crítica: ${topNeeds}. Essas áreas vazias estão causando o sofrimento em seus relacionamentos. A boa notícia: a partir de agora você sabe o que procurar.`,
-                insight: 'Seus padrões destrutivos são tentativas de compensar essas necessidades não atendidas.'
+                title: 'Necessidades pedindo atenção urgente',
+                message: `Considerando seu momento ${statusLabel}, suas maiores necessidades agora são: ${topNeeds}. ${personalizedReading}`,
+                insight: `Ação fiel ao seu perfil: ${personalizedAction}`
             };
         } 
         else if (average >= 2.5) {
             return {
                 level: 'moderado',
                 title: 'Necessidades Importantes Desatendidas',
-                message: `Você tem buracos em: ${topNeeds}. Isso explica muito do que sente. Agora você pode ser intencional em atender essas necessidades.`,
-                insight: 'O caminho para a saúde passa por reconhecer o que realmente você precisa.'
+                message: `No seu momento ${statusLabel}, há sinais importantes em: ${topNeeds}. ${personalizedReading}`,
+                insight: `Próximo passo prático: ${personalizedAction}`
             };
         } 
         else {
             return {
                 level: 'baixo',
                 title: 'Necessidades Relativamente Balanceadas',
-                message: `Você está mais equilibrado que o comum. Mesmo assim, há espaço: ${topNeeds}. Ótimo ponto de partida.`,
-                insight: 'Você já tem uma base sólida. Agora é sobre otimizar.'
+                message: `Você está mais equilibrado que o comum para o momento ${statusLabel}. Mesmo assim, vale otimizar: ${topNeeds}. ${personalizedReading}`,
+                insight: `Ajuste fino: ${personalizedAction}`
             };
         }
     }
@@ -2387,29 +2945,53 @@ class App {
             relationships: {
                 title: 'A crença está afetando seu amor',
                 body: 'Você tende a ler valor próprio pela resposta do outro. Isso pode gerar carência, tolerância ao mínimo, medo de desagradar e dificuldade em sustentar verdade.',
-                practicalShift: 'Seu eixo de reconstrução aqui é: respeito próprio, limite calmo e presença sem mendigar validação.'
+                practicalShift: 'Seu eixo de reconstrução aqui é: respeito próprio, limite calmo e presença sem mendigar validação.',
+                practicalActions: [
+                    'Antes de mandar mensagem por ansiedade, espere 10 minutos e volte para sua respiração.',
+                    'Escreva: "eu não preciso provar valor para ser escolhido; eu preciso agir com respeito por mim".',
+                    'Faça uma escolha pequena sem pedir aprovação e observe que você continua inteiro.'
+                ]
             },
             work: {
                 title: 'A crença está afetando sua postura profissional',
                 body: 'Seu valor pode estar ficando refém de performance, comparação e aprovação. Isso enfraquece autoridade, clareza e iniciativa.',
-                practicalShift: 'Seu eixo de reconstrução aqui é: posicionamento, constância e coragem para ocupar espaço.'
+                practicalShift: 'Seu eixo de reconstrução aqui é: posicionamento, constância e coragem para ocupar espaço.',
+                practicalActions: [
+                    'Escolha uma entrega pequena e finalize antes de buscar opinião.',
+                    'Anote uma evidência concreta de competência por dia durante 7 dias.',
+                    'Troque "preciso provar que sou bom" por "vou construir valor com entrega".'
+                ]
             },
             selfworth: {
                 title: 'A crença está afetando sua base interna',
                 body: 'A cobrança interna ficou maior do que o respeito por si. Quando isso acontece, toda área da vida perde estabilidade.',
-                practicalShift: 'Seu eixo de reconstrução aqui é: dignidade interna, autoverdade e constância em pequenas promessas.'
+                practicalShift: 'Seu eixo de reconstrução aqui é: dignidade interna, autoverdade e constância em pequenas promessas.',
+                practicalActions: [
+                    'Cole ou escreva em um lugar visível: "Eu sou suficiente para começar".',
+                    'Elogie uma atitude sua por dia, sem ironia e sem diminuir o avanço.',
+                    'Cumpra uma promessa pequena para si mesmo antes de tentar mudar tudo.'
+                ]
             },
             all: {
                 title: 'A crença está espalhada pela sua vida',
                 body: 'Amor, trabalho, autoestima e escolhas estão sendo filtrados por uma lente de insuficiência. Isso pede reconstrução mais intencional.',
-                practicalShift: 'Seu eixo de reconstrução aqui é: trocar prova por presença, culpa por responsabilidade e medo por direção.'
+                practicalShift: 'Seu eixo de reconstrução aqui é: trocar prova por presença, culpa por responsabilidade e medo por direção.',
+                practicalActions: [
+                    'Observe três vezes no dia quando você tenta provar valor e nomeie o padrão.',
+                    'Repita com intenção: "eu não preciso provar valor; eu preciso construir valor".',
+                    'Escolha uma ação diária de disciplina para virar evidência de identidade.'
+                ]
             }
         };
 
         return summaryMap[beliefImpact?.area] || {
             title: 'Sua crença central pede atenção',
             body: 'Existe uma área importante da sua vida sendo impactada pela sensação de insuficiência.',
-            practicalShift: 'Comece observando onde você diminui sua presença para tentar ser aceito.'
+            practicalShift: 'Comece observando onde você diminui sua presença para tentar ser aceito.',
+            practicalActions: [
+                'Escreva uma frase de suficiência e leia antes de agir por ansiedade.',
+                'Cumpra uma promessa pequena para gerar evidência interna.'
+            ]
         };
     }
 
@@ -2734,22 +3316,349 @@ class App {
         };
     }
 
-    calculateMission9VocationalDirection(answers) {
+    getMasculineSevenDayPlan(profileTitle = 'Direção Restaurada') {
+        return [
+            'Dia 1: organize seu ambiente e elimine uma distração clara.',
+            'Dia 2: defina um objetivo simples para os próximos 7 dias.',
+            'Dia 3: pratique 20 minutos de movimento físico possível para sua realidade.',
+            'Dia 4: reduza um excesso que está drenando sua energia.',
+            'Dia 5: cumpra uma promessa pequena feita a si mesmo.',
+            'Dia 6: tenha uma conversa ou tome uma decisão que vem sendo adiada.',
+            'Dia 7: revise seu progresso e escolha a próxima meta.'
+        ];
+    }
+
+    calculateMasculineEnergyProfile(answers) {
         if (!answers || typeof answers !== 'object') return null;
 
         const missionData = MissionContent[9];
-        const profileScores = {
-            leadership: 0,
-            care: 0,
-            communication: 0,
-            execution: 0,
-            creative: 0,
-            rebuild: 0
+        const patternScores = {
+            drift: 0,
+            dispersed: 0,
+            immediate: 0,
+            tired: 0,
+            rebuilding: 0,
+            direction: 0
         };
 
-        let clarityLevel = 'media';
-        let currentMoment = 'explorar';
+        let issueTotal = 0;
+        let directionTotal = 0;
+        const answerDetails = [];
+
+        missionData.questions.forEach(question => {
+            const rawValue = Number(answers[question.id] || 0);
+            if (!rawValue) return;
+
+            const issueScore = question.reverse ? 5 - rawValue : rawValue;
+            const directionScore = question.reverse ? rawValue : 5 - rawValue;
+
+            issueTotal += issueScore;
+            directionTotal += directionScore;
+            patternScores[question.signal] = (patternScores[question.signal] || 0) + issueScore;
+
+            if (issueScore >= 3) {
+                patternScores.rebuilding += 1;
+            }
+
+            answerDetails.push({
+                id: question.id,
+                text: question.text,
+                value: rawValue,
+                issueScore,
+                signal: question.signal
+            });
+        });
+
+        const averageIssue = issueTotal / missionData.questions.length;
+        const strongestPattern = Object.entries(patternScores)
+            .filter(([id]) => id !== 'direction')
+            .sort(([, a], [, b]) => b - a)[0]?.[0] || 'rebuilding';
+
+        const hasDirection = directionTotal >= 28 && averageIssue <= 2.3;
+        const isRebuilding = !hasDirection && averageIssue <= 2.9 && directionTotal >= 22;
+        const profileId = hasDirection ? 'direction' : (isRebuilding ? 'rebuilding' : strongestPattern);
+
+        const profileMap = {
+            drift: {
+                id: 'drift',
+                title: 'Homem à Deriva',
+                dominantPattern: 'vida no automático e falta de direção prática',
+                description: 'Você não parece sem capacidade. O sinal principal é estar sendo conduzido pela rotina, pelas demandas e pelos impulsos do dia.',
+                consequence: 'A consequência mais visível é perder energia tentando apagar incêndio, sem construir uma direção própria.',
+                risk: 'Se continuar igual, a sensação de desperdício pode aumentar e afetar autoconfiança, relacionamento e presença profissional.',
+                hiddenStrength: 'Sua força escondida é que basta um objetivo simples e uma rotina mínima para sua energia começar a voltar para o eixo.',
+                immediateStep: 'Defina hoje um objetivo de 7 dias e escreva qual distração precisa sair do caminho.',
+                impact: 'A falta de direção pode aparecer como irritabilidade, ausência emocional, dificuldade de liderar a própria rotina e baixa constância no trabalho.',
+                directionPhrase: 'Eu deixo de viver à deriva quando escolho uma direção e ajo antes da vontade perfeita.'
+            },
+            dispersed: {
+                id: 'dispersed',
+                title: 'Homem Disperso',
+                dominantPattern: 'excesso de estímulo e foco fragmentado',
+                description: 'Sua energia parece estar espalhada em muitas telas, tarefas, conversas e urgências que nem sempre constroem futuro.',
+                consequence: 'A consequência principal é começar muita coisa, concluir pouco e terminar o dia cansado sem sensação de avanço.',
+                risk: 'Se continuar igual, seu foco pode ficar cada vez mais fraco e sua autoconfiança passa a depender de momentos raros de produtividade.',
+                hiddenStrength: 'Sua força escondida é a capacidade de recuperar foco quando reduz estímulos e protege blocos curtos de atenção.',
+                immediateStep: 'Escolha um bloco de 30 minutos sem notificação para fazer uma tarefa que importa.',
+                impact: 'A dispersão pode afetar presença no relacionamento, produtividade, clareza de propósito e percepção de respeito por si mesmo.',
+                directionPhrase: 'Minha energia volta quando eu paro de me espalhar e protejo o que realmente importa.'
+            },
+            immediate: {
+                id: 'immediate',
+                title: 'Homem em Modo Prazer Imediato',
+                dominantPattern: 'busca de alívio rápido quando aparece tensão',
+                description: 'Seu padrão dominante pode ser procurar alívio imediato quando surge ansiedade, frustração ou cansaço.',
+                consequence: 'A consequência principal é trocar construção por descarga de tensão, e depois sentir queda de energia ou arrependimento.',
+                risk: 'Se continuar igual, impulsos pequenos podem comandar decisões grandes e enfraquecer sua identidade.',
+                hiddenStrength: 'Sua força escondida é que domínio próprio cresce com pausas pequenas, ambiente ajustado e decisões antecipadas.',
+                immediateStep: 'Escolha um excesso para reduzir por 7 dias e substitua por movimento físico, oração, leitura ou tarefa objetiva.',
+                impact: 'O prazer imediato pode drenar foco, presença, autocontrole e confiança para conduzir família, relacionamento e trabalho.',
+                directionPhrase: 'Eu não sou obrigado a obedecer todo impulso; minha energia pode servir a um futuro maior.'
+            },
+            tired: {
+                id: 'tired',
+                title: 'Homem Cansado e Sobrecarregado',
+                dominantPattern: 'energia baixa, rotina pesada e corpo pouco cuidado',
+                description: 'Seu resultado indica que sua rotina pode estar cobrando mais energia do que você consegue repor com qualidade.',
+                consequence: 'A consequência principal é viver no limite: menos paciência, menos foco e menos presença com quem importa.',
+                risk: 'Se continuar igual, você pode confundir cansaço acumulado com falta de valor ou falta de capacidade.',
+                hiddenStrength: 'Sua força escondida está em voltar ao básico: sono, movimento, ambiente, comida mais limpa e menos excesso.',
+                immediateStep: 'Escolha um ajuste de saúde simples para os próximos 7 dias: sono, caminhada, água, comida ou redução de álcool.',
+                impact: 'A sobrecarga pode afetar humor, relacionamento, produtividade, desejo de construir e clareza de propósito.',
+                directionPhrase: 'Cuidar do meu corpo não é vaidade; é base para conduzir minha vida com presença.'
+            },
+            rebuilding: {
+                id: 'rebuilding',
+                title: 'Homem em Reconstrução',
+                dominantPattern: 'consciência surgindo e base sendo reorganizada',
+                description: 'Você já percebe padrões que precisam mudar e parece estar em um ponto de retomada, não de condenação.',
+                consequence: 'A consequência principal é viver uma fase sensível: se agir pequeno, avança; se esperar perfeição, volta ao ciclo antigo.',
+                risk: 'Se continuar sem plano simples, a consciência pode virar culpa e não transformação.',
+                hiddenStrength: 'Sua força escondida é a honestidade. Quando um homem para de mentir para si, ele começa a recuperar comando.',
+                immediateStep: 'Escolha uma promessa pequena para cumprir por 7 dias e acompanhe em uma nota simples.',
+                impact: 'A reconstrução pode fortalecer autoconfiança, relacionamento e propósito quando vira comportamento repetido.',
+                directionPhrase: 'Eu não preciso provar valor. Eu preciso construir valor com pequenas decisões repetidas.'
+            },
+            direction: {
+                id: 'direction',
+                title: 'Homem com Direção Emergente',
+                dominantPattern: 'clareza inicial, energia mais organizada e prontidão para avançar',
+                description: 'Seu resultado mostra sinais de direção surgindo. Ainda existe espaço para ajuste, mas você já tem base para conduzir melhor sua energia.',
+                consequence: 'A consequência positiva é ter mais chance de transformar intenção em rotina, presença e progresso mensurável.',
+                risk: 'O risco é relaxar no básico e achar que clareza substitui repetição.',
+                hiddenStrength: 'Sua força escondida é a capacidade de liderar a si mesmo antes de tentar liderar qualquer outra área.',
+                immediateStep: 'Defina uma meta de 90 dias e escolha uma ação de 7 dias que prove compromisso com essa direção.',
+                impact: 'Quando sua direção amadurece, foco, relacionamento, trabalho e propósito tendem a ganhar mais coerência.',
+                directionPhrase: 'Minha disciplina de hoje fortalece minha identidade de amanhã.'
+            }
+        };
+
+        const profile = profileMap[profileId] || profileMap.rebuilding;
+        const sevenDayPlan = this.getMasculineSevenDayPlan(profile.title);
+        const recommendedHabits = [
+            'Sono mais regular e horário mínimo para desacelerar à noite.',
+            '20 minutos de caminhada, treino de força ou movimento possível.',
+            'Reduzir um excesso que rouba energia e clareza.',
+            'Organizar ambiente físico e digital para diminuir distrações.',
+            'Escolher uma prática de corpo, mente ou espiritualidade para manter por 7 dias.'
+        ];
+
+        return {
+            profileId: profile.id,
+            profileTitle: profile.title,
+            dominantPattern: profile.dominantPattern,
+            description: profile.description,
+            consequence: profile.consequence,
+            risk: profile.risk,
+            hiddenStrength: profile.hiddenStrength,
+            immediateStep: profile.immediateStep,
+            impact: profile.impact,
+            recommendedHabits,
+            sevenDayPlan,
+            directionPhrase: profile.directionPhrase,
+            repetitionInsight: MissionContent[9].repetitionInsight,
+            internalReprogramming: MissionContent[9].internalReprogramming,
+            scores: patternScores,
+            averageIssue: Number(averageIssue.toFixed(2)),
+            directionScore: directionTotal,
+            answers: answerDetails,
+            analyzedAt: new Date().toISOString()
+        };
+    }
+
+    generateMasculineEnergyFeedback(masculineEnergy) {
+        if (!masculineEnergy?.profileTitle) {
+            return {
+                title: 'Energia em observação',
+                message: 'Seu resultado ainda pede mais honestidade prática sobre rotina, foco e autocontrole.',
+                actionable: 'Comece pelo básico: reduza uma distração, movimente o corpo e cumpra uma promessa pequena por 7 dias.'
+            };
+        }
+
+        return {
+            title: masculineEnergy.profileTitle,
+            message: `${masculineEnergy.description} ${masculineEnergy.consequence}`,
+            actionable: masculineEnergy.immediateStep
+        };
+    }
+
+    generateMasculineEnergySummary(masculineEnergy = {}) {
+        if (masculineEnergy?.profileTitle) {
+            return {
+                title: masculineEnergy.profileTitle,
+                dominantPattern: masculineEnergy.dominantPattern,
+                body: `${masculineEnergy.description} ${masculineEnergy.impact}`,
+                consequence: masculineEnergy.consequence,
+                risk: masculineEnergy.risk,
+                hiddenStrength: masculineEnergy.hiddenStrength,
+                habits: masculineEnergy.recommendedHabits || [],
+                sevenDayPlan: masculineEnergy.sevenDayPlan || this.getMasculineSevenDayPlan(masculineEnergy.profileTitle),
+                directionPhrase: masculineEnergy.directionPhrase,
+                immediateStep: masculineEnergy.immediateStep
+            };
+        }
+
+        return {
+            title: 'Energia masculina em observação',
+            dominantPattern: 'padrão ainda não identificado',
+            body: 'Esta etapa ajuda a perceber como rotina, foco, autocontrole e cuidado diário influenciam sua presença, sua autoconfiança e seus relacionamentos.',
+            consequence: 'Sem observação prática, a energia tende a seguir para distrações e urgências.',
+            risk: 'Continuar sem direção clara pode manter o ciclo de cansaço, dispersão e baixa constância.',
+            hiddenStrength: 'A força começa quando você decide conduzir o básico por alguns dias.',
+            habits: [
+                'Sono mais regular',
+                'Movimento físico possível',
+                'Redução de excessos',
+                'Organização do ambiente',
+                'Menos estímulos vazios'
+            ],
+            sevenDayPlan: this.getMasculineSevenDayPlan(),
+            directionPhrase: 'Você não recupera sua força apenas pensando. Você recupera quando começa a se conduzir.',
+            immediateStep: 'Organize seu ambiente e elimine uma distração clara.'
+        };
+    }
+
+    getPurposeJourneySignals() {
+        const risks = [];
+        const labels = [];
+        const mission1Answers = this.state.answers?.mission_1?.answer || {};
+        const identityPatterns = this.state.result.identityProfile?.allPatterns || [];
+        const relationshipPattern = this.state.result.relationshipImpact?.primaryPattern?.id || '';
+        const beliefArea = this.state.result.beliefImpact?.area || '';
+        const masculineProfileId = this.state.result.masculineEnergy?.profileId || '';
+
+        const addSignal = (risk, label) => {
+            risks.push(risk);
+            labels.push(label);
+        };
+
+        if (['much', 'sometimes'].includes(mission1Answers.q1) || ['much', 'sometimes'].includes(mission1Answers.q4)) {
+            addSignal('confidence', 'baixa autoconfiança aparecendo nas respostas anteriores');
+        }
+
+        if (['much', 'sometimes'].includes(mission1Answers.q2)) {
+            addSignal('validation', 'busca de validação antes de se posicionar');
+        }
+
+        if (identityPatterns.some(pattern => pattern.id === 'compulsive_control') || relationshipPattern === 'control') {
+            addSignal('control', 'tendência a excesso de controle quando sente insegurança');
+        }
+
+        if (identityPatterns.some(pattern => ['passivity', 'victimization'].includes(pattern.id))) {
+            addSignal('action', 'dificuldade de transformar consciência em ação consistente');
+        }
+
+        if (beliefArea === 'work' || beliefArea === 'all' || relationshipPattern === 'direction') {
+            addSignal('clarity', 'necessidade de clareza para fortalecer direção e posicionamento');
+        }
+
+        if (masculineProfileId === 'drift') {
+            addSignal('clarity', 'energia pedindo direção mais clara antes de expandir');
+        }
+
+        if (masculineProfileId === 'dispersed') {
+            addSignal('action', 'dispersão de energia pedindo foco e bloco curto de execução');
+        }
+
+        if (masculineProfileId === 'immediate') {
+            addSignal('control', 'impulsos pedindo mais autocontrole e decisão antecipada');
+        }
+
+        if (masculineProfileId === 'tired') {
+            addSignal('confidence', 'cansaço e sobrecarga pedindo reconstrução do básico');
+        }
+
+        return {
+            risks,
+            labels: [...new Set(labels)]
+        };
+    }
+
+    buildPurposeDirectionPhrase(primary, support, riskId, journeySignals) {
+        if (!primary) {
+            return 'Meu próximo passo não precisa ser perfeito; precisa ser verdadeiro, simples e sustentado.';
+        }
+
+        if (riskId === 'validation') {
+            return `Meu perfil ${primary.title} cresce quando eu ajo com verdade antes de pedir permissão para existir.`;
+        }
+
+        if (riskId === 'control') {
+            return `Meu perfil ${primary.title} fica mais maduro quando eu escolho direção sem tentar controlar todos os detalhes.`;
+        }
+
+        if (riskId === 'action') {
+            return `Meu perfil ${primary.title} se fortalece quando eu transformo clareza em uma ação pequena nos próximos 7 dias.`;
+        }
+
+        if (riskId === 'clarity') {
+            return `Meu perfil ${primary.title} encontra clareza testando uma hipótese simples, não esperando certeza total.`;
+        }
+
+        if (riskId === 'confidence') {
+            return `Meu perfil ${primary.title} precisa de pequenas evidências de confiança, não de comparação com a fase dos outros.`;
+        }
+
+        if (support?.title) {
+            return `Meu caminho começa pelo perfil ${primary.title}, com apoio do ${support.title}, em ações simples e consistentes.`;
+        }
+
+        if (journeySignals?.labels?.length) {
+            return `Meu caminho fica mais claro quando eu respeito meu momento atual e escolho uma ação pequena com presença.`;
+        }
+
+        return primary.directionPhrase;
+    }
+
+    calculateMission9VocationalDirection(answers) {
+        if (!answers || typeof answers !== 'object') return null;
+
+        const missionData = MissionContent[10];
+        const profileScores = {
+            communicator: 0,
+            caregiver: 0,
+            executor: 0,
+            creator: 0,
+            leader: 0,
+            analyst: 0,
+            rebuilder: 0
+        };
+
+        const riskScores = {
+            validation: 0,
+            control: 0,
+            clarity: 0,
+            action: 0,
+            confidence: 0,
+            boundaries: 0,
+            visibility: 0
+        };
+
+        let currentMoment = 'explore';
+        let selectedSkill = '';
+        let selectedAction = '';
         const chosenLabels = {};
+        const selectedOptions = [];
 
         missionData.questions.forEach(question => {
             const selectedId = answers[question.id];
@@ -2757,18 +3666,32 @@ class App {
             if (!selectedOption) return;
 
             chosenLabels[question.id] = selectedOption.label;
+            selectedOptions.push(selectedOption);
 
             (selectedOption.profiles || []).forEach(profileId => {
                 profileScores[profileId] = (profileScores[profileId] || 0) + 1;
             });
 
-            if (selectedOption.clarity) {
-                clarityLevel = selectedOption.clarity;
+            if (selectedOption.risk) {
+                riskScores[selectedOption.risk] = (riskScores[selectedOption.risk] || 0) + 1;
             }
 
             if (selectedOption.moment) {
                 currentMoment = selectedOption.moment;
             }
+
+            if (selectedOption.skill) {
+                selectedSkill = selectedOption.skill;
+            }
+
+            if (selectedOption.action) {
+                selectedAction = selectedOption.action;
+            }
+        });
+
+        const journeySignals = this.getPurposeJourneySignals();
+        journeySignals.risks.forEach(riskId => {
+            riskScores[riskId] = (riskScores[riskId] || 0) + 1;
         });
 
         const rankedProfiles = Object.entries(profileScores)
@@ -2776,80 +3699,134 @@ class App {
             .map(([id, score]) => ({ id, score }));
 
         const primaryProfile = rankedProfiles[0];
-        const supportProfile = rankedProfiles.find(profile => profile.id !== primaryProfile?.id) || rankedProfiles[1];
+        const supportProfile = rankedProfiles.find(profile => profile.id !== primaryProfile?.id && profile.score > 0) || rankedProfiles[1];
 
         const profileMap = {
-            leadership: {
-                id: 'leadership',
+            communicator: {
+                id: 'communicator',
+                legacyArea: 'express',
+                title: 'Comunicador e Influenciador',
+                summary: 'Você tende a ganhar energia quando compartilha ideias, orienta pessoas, traduz experiências em mensagens e cria pontes por meio da palavra.',
+                mainStrength: 'transformar ideias e experiências em mensagens que movimentam pessoas',
+                environment: 'ambientes com troca, conversa, ensino, vendas, conteúdo, apresentação ou influência saudável',
+                skillToDevelop: 'clareza de mensagem, consistência e coragem de aparecer',
+                defaultRisk: 'validation',
+                talents: ['comunicação', 'ensino', 'influência', 'conexão', 'clareza verbal'],
+                paths: ['conteúdo', 'ensino', 'vendas consultivas', 'comunicação', 'marketing', 'palestras ou conversas guiadas'],
+                nextSteps: [
+                    'Produza uma pequena mensagem, vídeo, texto ou conversa guiada nos próximos 7 dias.',
+                    'Escolha uma ideia útil e compartilhe com uma pessoa ou pequeno grupo.',
+                    'Organize sua mensagem em começo, ponto central e convite para ação.'
+                ],
+                directionPhrase: 'Minha voz fica mais forte quando eu paro de esperar aprovação e começo a servir com clareza.'
+            },
+            caregiver: {
+                id: 'caregiver',
+                legacyArea: 'develop',
+                title: 'Cuidador e Conector',
+                summary: 'Você tende a gerar valor quando escuta, apoia, orienta e cria segurança emocional para que pessoas avancem com mais confiança.',
+                mainStrength: 'perceber necessidades humanas e criar vínculos de confiança',
+                environment: 'ambientes colaborativos, humanos, educativos, terapêuticos, comunitários ou de atendimento',
+                skillToDevelop: 'limites saudáveis, método de apoio e cuidado sem autoabandono',
+                defaultRisk: 'boundaries',
+                talents: ['escuta', 'acolhimento', 'orientação', 'empatia', 'conexão'],
+                paths: ['atendimento', 'educação', 'mentoria', 'suporte humano', 'relacionamento com clientes', 'projetos de cuidado'],
+                nextSteps: [
+                    'Ofereça apoio a uma pessoa, mas defina antes qual limite você vai respeitar.',
+                    'Transforme seu cuidado em uma orientação simples, com começo, meio e fim.',
+                    'Observe onde ajudar vira excesso de responsabilidade sobre você.'
+                ],
+                directionPhrase: 'Eu posso ser apoio sem virar suporte ilimitado para tudo.'
+            },
+            executor: {
+                id: 'executor',
+                legacyArea: 'develop',
+                title: 'Executor e Organizador',
+                summary: 'Você tende a render melhor quando existe meta clara, processo, organização e um problema concreto para resolver com consistência.',
+                mainStrength: 'transformar intenção em etapa, rotina e entrega',
+                environment: 'ambientes com processos claros, metas, prazos, rotina, gestão de tarefas e execução prática',
+                skillToDevelop: 'priorização, constância e conclusão do que foi iniciado',
+                defaultRisk: 'action',
+                talents: ['organização', 'execução', 'responsabilidade', 'processo', 'solução prática'],
+                paths: ['operações', 'administração', 'produção', 'gestão de rotina', 'projetos', 'serviços estruturados'],
+                nextSteps: [
+                    'Escolha uma pendência, divida em três passos e conclua o primeiro bloco nesta semana.',
+                    'Crie uma lista curta com uma prioridade por dia nos próximos 7 dias.',
+                    'Finalize uma entrega pequena antes de abrir uma nova frente.'
+                ],
+                directionPhrase: 'Meu avanço começa quando eu simplifico, organizo e concluo o próximo passo.'
+            },
+            creator: {
+                id: 'creator',
+                legacyArea: 'express',
+                title: 'Criador e Expressivo',
+                summary: 'Você tende a ganhar energia quando imagina, cria, dá forma a ideias e transforma percepção em algo visível, sensível ou original.',
+                mainStrength: 'dar forma a ideias, imagens, textos, experiências ou soluções diferentes',
+                environment: 'ambientes com liberdade criativa, experimentação, estética, escrita, design, conteúdo ou inovação',
+                skillToDevelop: 'tirar ideias do campo mental e transformar em amostras visíveis',
+                defaultRisk: 'visibility',
+                talents: ['criatividade', 'expressão', 'imaginação', 'estética', 'soluções originais'],
+                paths: ['design', 'conteúdo autoral', 'arte', 'escrita', 'produtos criativos', 'experiências digitais'],
+                nextSteps: [
+                    'Crie uma amostra pequena e visível de uma ideia, sem esperar ficar perfeita.',
+                    'Escolha um formato simples: texto, imagem, protótipo, roteiro, página ou publicação.',
+                    'Mostre para uma pessoa segura e observe a resposta sem se confundir com crítica.'
+                ],
+                directionPhrase: 'Minha criatividade amadurece quando deixa de ser segredo e vira entrega.'
+            },
+            leader: {
+                id: 'leader',
                 legacyArea: 'lead',
-                title: 'Perfil de liderança e direção',
-                summary: 'Você tende a render melhor quando assume frente, organiza direção, enxerga o todo e sustenta decisão.',
+                title: 'Líder e Direcionador',
+                summary: 'Você tende a ganhar força quando assume responsabilidade, decide, conduz projetos e ajuda pessoas ou situações a saírem da indefinição.',
+                mainStrength: 'criar direção, tomar decisão e sustentar responsabilidade',
+                environment: 'ambientes com autonomia, liderança, decisão, negociação, projetos e responsabilidade clara',
+                skillToDevelop: 'decisão com presença, comunicação direta e delegação madura',
+                defaultRisk: 'control',
+                talents: ['liderança', 'decisão', 'visão', 'direção', 'responsabilidade'],
                 paths: ['liderança de equipe', 'coordenação', 'gestão', 'negócios próprios', 'condução de projetos'],
                 nextSteps: [
-                    'Escolha uma responsabilidade concreta para liderar melhor nos próximos 30 dias.',
-                    'Fortaleça decisão, comunicação clara e senso de prioridade.',
-                    'Evite querer liderar tudo ao mesmo tempo; liderança madura também sabe focar.'
-                ]
+                    'Escolha uma decisão pendente, defina o critério e comunique o próximo movimento.',
+                    'Assuma uma frente concreta sem tentar controlar todas as variáveis.',
+                    'Defina uma prioridade e uma pessoa ou recurso que pode apoiar a execução.'
+                ],
+                directionPhrase: 'Eu lidero melhor quando escolho direção com calma e assumo o próximo movimento.'
             },
-            care: {
-                id: 'care',
+            analyst: {
+                id: 'analyst',
                 legacyArea: 'develop',
-                title: 'Perfil de cuidado e conexão',
-                summary: 'Você tende a gerar valor quando escuta, acolhe, fortalece pessoas e cria vínculos de confiança.',
-                paths: ['atendimento', 'educação', 'mentoria', 'suporte humano', 'serviços de cuidado e relacionamento'],
+                title: 'Analista e Estrategista',
+                summary: 'Você tende a render melhor quando observa padrões, organiza informações, compara cenários e transforma confusão em estratégia.',
+                mainStrength: 'enxergar padrões, riscos e caminhos que outras pessoas ainda não perceberam',
+                environment: 'ambientes com estudo, estratégia, análise, planejamento, dados, diagnóstico ou solução de problemas complexos',
+                skillToDevelop: 'decidir com informação suficiente sem esperar certeza total',
+                defaultRisk: 'clarity',
+                talents: ['análise', 'estratégia', 'planejamento', 'diagnóstico', 'visão sistêmica'],
+                paths: ['estratégia', 'pesquisa', 'planejamento', 'consultoria', 'dados', 'gestão de conhecimento'],
                 nextSteps: [
-                    'Observe onde sua capacidade de cuidado pode virar entrega útil e sustentável.',
-                    'Transforme sensibilidade em método, para não viver só de boa intenção.',
-                    'Cuide sem se abandonar; vínculo saudável também precisa de limite.'
-                ]
+                    'Monte um plano de uma página com prioridade, prazo e um teste pequeno para executar.',
+                    'Escolha uma hipótese e valide com uma ação simples nesta semana.',
+                    'Defina qual informação é suficiente para começar sem travar no excesso de análise.'
+                ],
+                directionPhrase: 'Minha clareza vira força quando a análise encontra uma ação simples.'
             },
-            communication: {
-                id: 'communication',
-                legacyArea: 'express',
-                title: 'Perfil de comunicação e influência',
-                summary: 'Você tende a prosperar quando traduz ideias, conecta pessoas, movimenta conversas e gera clareza pelo que fala.',
-                paths: ['vendas', 'conteúdo', 'ensino', 'comunicação', 'marketing', 'posicionamento de marca'],
-                nextSteps: [
-                    'Treine sua voz em contextos reais: conversas, conteúdos, apresentações ou vendas.',
-                    'Organize melhor sua mensagem para não depender só do improviso.',
-                    'Influência saudável nasce de verdade, utilidade e presença.'
-                ]
-            },
-            execution: {
-                id: 'execution',
-                legacyArea: 'develop',
-                title: 'Perfil de execução e consistência',
-                summary: 'Você tende a render melhor quando há processo, constância, responsabilidade e entrega bem feita.',
-                paths: ['operações', 'gestão de rotina', 'produção', 'áreas administrativas', 'execução de projetos'],
-                nextSteps: [
-                    'Escolha uma habilidade central e fortaleça repetição com método.',
-                    'Use sua constância como ativo, não como prisão.',
-                    'Seu crescimento costuma acontecer mais por disciplina do que por pressa.'
-                ]
-            },
-            creative: {
-                id: 'creative',
-                legacyArea: 'express',
-                title: 'Perfil criativo e expressão',
-                summary: 'Você tende a gerar valor quando pode imaginar, criar novas formas, comunicar estética ou transformar ideia em experiência.',
-                paths: ['design', 'criação', 'estética', 'conteúdo autoral', 'produtos criativos', 'solução de problemas'],
-                nextSteps: [
-                    'Pare de esperar o cenário ideal e produza um teste pequeno do que você quer criar.',
-                    'Criação madura precisa de espaço, mas também de rotina mínima.',
-                    'Transforme inspiração em portfólio, amostra ou entrega visível.'
-                ]
-            },
-            rebuild: {
-                id: 'rebuild',
+            rebuilder: {
+                id: 'rebuilder',
                 legacyArea: 'rebuild',
-                title: 'Perfil de reconstrução e recomeço',
-                summary: 'Seu momento sugere que o mais inteligente agora é reorganizar base, clareza, energia e direção antes de expandir demais.',
-                paths: ['recolocação com estratégia', 'reorganização profissional', 'retomada de rotina', 'transição de carreira com base forte'],
+                title: 'Reconstrutor em Transição',
+                summary: 'Seu momento sugere reconstruir base, recuperar energia, aprender com a fase atual e escolher uma rota mais coerente sem pressa excessiva.',
+                mainStrength: 'reorganizar a vida depois de fases difíceis e voltar a crescer com mais consciência',
+                environment: 'ambientes seguros para aprender, retomar ritmo, testar caminhos e reconstruir confiança passo a passo',
+                skillToDevelop: 'autoconfiança prática, rotina de base e decisão sem comparação',
+                defaultRisk: 'confidence',
+                talents: ['resiliência', 'aprendizado', 'recomeço', 'adaptação', 'reconstrução'],
+                paths: ['transição de carreira', 'reorganização de rotina', 'retomada de estudos', 'projetos de base', 'recomeço profissional'],
                 nextSteps: [
-                    'Organize rotina, energia, prioridades e ambiente antes de se cobrar grandes saltos.',
-                    'Volte a confiar em si por meio de constância pequena e repetida.',
-                    'Recomeço não é atraso; pode ser a base certa para crescer melhor depois.'
-                ]
+                    'Escolha um ponto de base para reorganizar: sono, agenda, ambiente, finanças ou energia.',
+                    'Crie uma vitória pequena e repetível para recuperar confiança nos próximos 7 dias.',
+                    'Pare de medir seu recomeço pela velocidade dos outros.'
+                ],
+                directionPhrase: 'Meu recomeço não precisa provar nada; precisa apenas criar base para o próximo passo.'
             }
         };
 
@@ -2859,18 +3836,34 @@ class App {
             connect: 'Momento de conexão e utilidade',
             express: 'Momento de expressão e visibilidade',
             lead: 'Momento de direção e protagonismo',
-            explorar: 'Momento de exploração com mais observação'
+            clarify: 'Momento de clareza estratégica',
+            explore: 'Momento de exploração com mais observação'
         };
 
-        const clarityMap = {
-            alta: 'clareza mais alta',
-            media: 'clareza em construção',
-            baixa: 'clareza inicial'
+        const riskMap = {
+            validation: 'buscar aprovação antes de agir',
+            control: 'tentar controlar demais e atrasar movimentos simples',
+            clarity: 'esperar clareza perfeita antes do primeiro teste',
+            action: 'ficar no insight e adiar a prática',
+            confidence: 'duvidar do próprio valor e comparar sua fase atual',
+            boundaries: 'cuidar demais e deixar seus limites para depois',
+            visibility: 'esconder ideias por medo de julgamento'
         };
 
-        const primary = profileMap[primaryProfile?.id] || profileMap.rebuild;
+        const primary = profileMap[primaryProfile?.id] || profileMap.rebuilder;
         const support = profileMap[supportProfile?.id] || null;
-        const recurringDesire = chosenLabels.desire || 'ganhar mais clareza sobre seu próximo passo';
+        const topRisk = Object.entries(riskScores)
+            .sort(([, a], [, b]) => b - a)
+            .find(([, score]) => score > 0)?.[0] || primary.defaultRisk;
+        const riskText = riskMap[topRisk] || riskMap[primary.defaultRisk];
+        const skillToDevelop = selectedSkill || primary.skillToDevelop;
+        const nextStep = selectedAction || primary.nextSteps[0];
+        const sevenDayPlan = [
+            nextStep,
+            `Reserve 30 minutos para organizar um teste simples ligado ao perfil ${primary.title}.`,
+            'No fim dos 7 dias, anote o que deu energia, o que drenou e qual ajuste merece continuar.'
+        ];
+        const directionPhrase = this.buildPurposeDirectionPhrase(primary, support, topRisk, journeySignals);
 
         return {
             area: primary.legacyArea,
@@ -2878,16 +3871,29 @@ class App {
             primaryProfile: primary,
             supportProfile: support,
             scores: profileScores,
-            clarityLevel,
-            clarityLabel: clarityMap[clarityLevel] || clarityMap.media,
+            purposeProfile: primary.title,
+            purposeSecondaryProfile: support?.title || 'Perfil de apoio ainda em observação',
+            purposeActionPlan: sevenDayPlan,
+            mainStrength: primary.mainStrength,
+            currentRisk: riskText,
+            riskId: topRisk,
+            favorableEnvironment: primary.environment,
+            skillToDevelop,
             currentMoment,
-            currentMomentLabel: currentMomentMap[currentMoment] || currentMomentMap.explorar,
-            recurringDesire,
+            currentMomentLabel: currentMomentMap[currentMoment] || currentMomentMap.explore,
+            clarityLabel: topRisk === 'clarity' ? 'clareza em construção' : 'clareza prática inicial',
+            recurringDesire: chosenLabels.lessFear || chosenLabels.currentPhrase || 'ganhar mais clareza sobre seu próximo passo',
             energyLabel: chosenLabels.energy || '',
-            styleLabel: chosenLabels.style || '',
-            skillLabel: chosenLabels.skills || '',
+            styleLabel: chosenLabels.environment || '',
+            skillLabel: chosenLabels.skillToDevelop || '',
+            talents: primary.talents,
+            blockingRisks: [riskText, ...journeySignals.labels].filter(Boolean),
             suggestedPaths: primary.paths,
-            nextSteps: primary.nextSteps,
+            nextStep,
+            nextSteps: sevenDayPlan,
+            directionPhrase,
+            selectedOptions: selectedOptions.map(option => option.label),
+            journeySignals: journeySignals.labels,
             analyzedAt: new Date().toISOString()
         };
     }
@@ -2895,16 +3901,16 @@ class App {
     generateMission9Feedback(vocationalDirection) {
         if (!vocationalDirection?.primaryProfile) {
             return {
-                title: 'Seu direcionamento inicial ainda está em observação',
-                message: 'Seu resultado sugere que você ainda está organizando base e clareza antes de definir um eixo profissional mais evidente.',
-                actionable: 'Repare no que te dá energia real, no que você sustenta melhor e no tipo de entrega que mais combina com seu momento.'
+                title: 'Seu direcionamento ainda está em observação',
+                message: 'Seu resultado sugere que você ainda está organizando base e clareza antes de escolher um eixo de ação mais evidente.',
+                actionable: 'Repare no que te dá energia real, no que você sustenta melhor e no tipo de entrega que combina com seu momento.'
             };
         }
 
         return {
             title: vocationalDirection.primaryProfile.title,
-            message: `${vocationalDirection.primaryProfile.summary} Seu momento atual aponta para ${vocationalDirection.currentMomentLabel.toLowerCase()}, com ${vocationalDirection.clarityLabel}.`,
-            actionable: vocationalDirection.nextSteps?.[0] || 'Escolha um próximo passo pequeno e consistente.'
+            message: `${vocationalDirection.primaryProfile.summary} Seu risco atual é ${vocationalDirection.currentRisk}.`,
+            actionable: vocationalDirection.nextStep || vocationalDirection.nextSteps?.[0] || 'Escolha um próximo passo pequeno e consistente.'
         };
     }
 
@@ -2917,7 +3923,16 @@ class App {
             return {
                 title: vocationalDirection.primaryProfile.title,
                 body: `${vocationalDirection.primaryProfile.summary} ${supportText}`,
-                nextStep: vocationalDirection.nextSteps?.[0] || 'Escolha um eixo inicial e sustente por algumas semanas.',
+                dominantProfile: vocationalDirection.purposeProfile || vocationalDirection.primaryProfile.title,
+                secondaryProfile: vocationalDirection.purposeSecondaryProfile || vocationalDirection.supportProfile?.title || 'Perfil de apoio ainda em observação',
+                mainStrength: vocationalDirection.mainStrength || vocationalDirection.primaryProfile.mainStrength,
+                currentRisk: vocationalDirection.currentRisk || 'adiar o próximo passo por falta de clareza total',
+                favorableEnvironment: vocationalDirection.favorableEnvironment || vocationalDirection.primaryProfile.environment,
+                skillToDevelop: vocationalDirection.skillToDevelop || vocationalDirection.primaryProfile.skillToDevelop,
+                directionPhrase: vocationalDirection.directionPhrase || vocationalDirection.primaryProfile.directionPhrase,
+                talents: vocationalDirection.talents || vocationalDirection.primaryProfile.talents || [],
+                blockingRisks: vocationalDirection.blockingRisks || [],
+                nextStep: vocationalDirection.nextStep || vocationalDirection.nextSteps?.[0] || 'Escolha um eixo inicial e sustente por alguns dias.',
                 currentMoment: vocationalDirection.currentMomentLabel,
                 clarity: vocationalDirection.clarityLabel,
                 recurringDesire: vocationalDirection.recurringDesire,
@@ -2971,7 +3986,16 @@ class App {
 
         return summaryMap[vocationalDirection?.area] || {
             title: 'Direção atual: clareza em construção',
-            body: 'Seu próximo passo profissional precisa de mais observação e consistência.',
+            body: 'Seu próximo passo precisa de mais observação prática e consistência.',
+            dominantProfile: 'Perfil em observação',
+            secondaryProfile: 'Perfil de apoio ainda em observação',
+            mainStrength: 'abertura para se observar com mais honestidade',
+            currentRisk: 'esperar clareza perfeita antes de testar uma ação simples',
+            favorableEnvironment: 'ambientes seguros para testar, aprender e ajustar rota',
+            skillToDevelop: 'clareza prática e ação pequena',
+            directionPhrase: 'Meu próximo passo não precisa ser perfeito; precisa ser verdadeiro, simples e sustentado.',
+            talents: ['observação', 'aprendizado', 'recomeço'],
+            blockingRisks: ['clareza ainda em construção'],
             nextStep: 'Volte a este diagnóstico após alguns dias de ação consciente.',
             currentMoment: 'Momento de exploração com mais observação',
             clarity: 'clareza inicial',
@@ -3002,14 +4026,16 @@ class App {
         const relationshipAwareness = state.result.relationshipAwareness || {};
         const relationshipImpact = state.result.relationshipImpact || {};
         const microplan = state.result.microPlan || {};
-        const vocationalDirection = state.result.vocationalDirection || {};
+        const masculineEnergy = state.result.masculineEnergy || {};
+        const vocationalDirection = state.result.purposeDirection || state.result.vocationalDirection || {};
 
-        const interpretation = this.interpretDiagnosticData(situation, needs, identity, microplan, beliefImpact, relationshipAwareness, relationshipImpact, vocationalDirection);
-        const actionPlan = this.generateActionPlan(needs, identity, microplan, relationshipImpact, beliefImpact, vocationalDirection);
+        const interpretation = this.interpretDiagnosticData(situation, needs, identity, microplan, beliefImpact, relationshipAwareness, relationshipImpact, vocationalDirection, masculineEnergy);
+        const actionPlan = this.generateActionPlan(needs, identity, microplan, relationshipImpact, beliefImpact, vocationalDirection, masculineEnergy);
         const beliefSummary = this.generateBeliefImpactSummary(beliefImpact);
         const relationshipAwarenessSummary = this.generateRelationshipAwarenessSummary(relationshipAwareness);
         const relationshipSummary = this.generateRelationshipConsultingSummary(relationshipImpact, beliefImpact, vocationalDirection);
         const relationalReconstruction = this.generateRelationalReconstructionSummary(identity, beliefImpact, relationshipImpact);
+        const masculineSummary = this.generateMasculineEnergySummary(masculineEnergy);
         const vocationalBridge = this.generateVocationalBridgeSummary(vocationalDirection, relationshipImpact, beliefImpact);
         const vocationalSummary = this.generateVocationalSummary(vocationalDirection);
         
@@ -3027,7 +4053,7 @@ class App {
                     </div>
                     <div class="metric-card">
                         <div class="metric-value">${state.badges.completed ? '✓' : ''}</div>
-                        <div class="metric-label">Conquistas: ${Object.values(state.badges).filter(b => b).length}/4</div>
+                        <div class="metric-label">Conquistas: ${Object.values(state.badges).filter(b => b).length}/${Object.keys(state.badges).length}</div>
                     </div>
                 </div>
             </div>
@@ -3054,12 +4080,35 @@ class App {
                 </div>
             </div>
 
+            <div class="diagnostic-section needs-context-section">
+                <h2>🧩 Necessidades e Momento Relacional</h2>
+                <div class="pattern-insight">
+                    <p><strong>Status informado:</strong> ${needs.relationshipStatusLabel || this.getRelationshipStatusLabel(state.user.relationshipStatus)}</p>
+                    <p>Suas necessidades humanas ficam mais fiéis quando são lidas dentro do seu momento relacional. Solteiro, casado ou divorciado, a mesma necessidade pode pedir ações diferentes.</p>
+                </div>
+                <div class="relationship-diagnostic-grid">
+                    ${(needs.topThree || []).slice(0, 3).map(need => `
+                        <div class="diagnostic-mini-card diagnostic-mini-card-neutral">
+                            <h3>${need.title}</h3>
+                            <p><strong>Leitura:</strong> ${need.personalizedReading || 'Observe como esta necessidade aparece na sua rotina.'}</p>
+                            <p><strong>Ação:</strong> ${need.personalizedAction || 'Escolha uma ação simples para atender essa necessidade com maturidade.'}</p>
+                        </div>
+                    `).join('')}
+                </div>
+            </div>
+
             <div class="diagnostic-section belief-section">
                 <h2>🧠 Crença Central em Ação</h2>
                 <div class="pattern-insight">
                     <p><strong>${beliefSummary.title}</strong></p>
                     <p>${beliefSummary.body}</p>
                     <p><strong>Ajuste-chave:</strong> ${beliefSummary.practicalShift}</p>
+                </div>
+                <div class="timeframe-plan">
+                    <h3>Ações práticas para reprogramar suficiência</h3>
+                    <div class="plan-content">
+                        ${(beliefSummary.practicalActions || []).map(item => `<div class="plan-item">• ${item}</div>`).join('')}
+                    </div>
                 </div>
             </div>
 
@@ -3137,25 +4186,57 @@ class App {
                 </div>
             </div>
 
-            <div class="diagnostic-section vocational-section">
-                <h2>🧭 Direcionamento Vocacional</h2>
+            <div class="diagnostic-section masculine-energy-section">
+                <h2>🧭 Saúde Masculina, Energia e Autocontrole</h2>
                 <div class="pattern-insight">
-                    <p><strong>${vocationalSummary.title}</strong></p>
-                    <p>${vocationalSummary.body}</p>
-                    <p><strong>Momento atual:</strong> ${vocationalSummary.currentMoment}</p>
-                    <p><strong>Grau de clareza:</strong> ${vocationalSummary.clarity}</p>
-                    <p><strong>Desejo recorrente:</strong> ${vocationalSummary.recurringDesire}</p>
-                    <p><strong>Próximo passo:</strong> ${vocationalSummary.nextStep}</p>
+                    <p><strong>Perfil identificado: ${masculineSummary.title}</strong></p>
+                    <p><strong>Padrão dominante:</strong> ${masculineSummary.dominantPattern}</p>
+                    <p>${masculineSummary.body}</p>
+                    <p><strong>Consequência principal:</strong> ${masculineSummary.consequence}</p>
+                    <p><strong>Risco se continuar igual:</strong> ${masculineSummary.risk}</p>
+                    <p><strong>Força escondida:</strong> ${masculineSummary.hiddenStrength}</p>
+                    <p><strong>Frase de direção pessoal:</strong> ${masculineSummary.directionPhrase}</p>
                 </div>
                 <div class="relationship-diagnostic-grid">
                     <div class="diagnostic-mini-card diagnostic-mini-card-growth">
-                        <h3>Caminhos com mais aderência agora</h3>
+                        <h3>Hábitos recomendados</h3>
                         <div class="plan-content">
-                            ${(vocationalSummary.suggestedPaths || []).slice(0, 3).map(item => `<div class="plan-item">• ${item}</div>`).join('')}
+                            ${(masculineSummary.habits || []).slice(0, 5).map(item => `<div class="plan-item">• ${item}</div>`).join('')}
                         </div>
                     </div>
                     <div class="diagnostic-mini-card diagnostic-mini-card-neutral">
-                        <h3>Próximos passos de teste</h3>
+                        <h3>Plano de 7 dias</h3>
+                        <div class="plan-content">
+                            ${(masculineSummary.sevenDayPlan || []).slice(0, 7).map(item => `<div class="plan-item">• ${item}</div>`).join('')}
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="diagnostic-section vocational-section">
+                <h2>🧭 Direcionamento de Propósito</h2>
+                <div class="pattern-insight">
+                    <p><strong>${vocationalSummary.title}</strong></p>
+                    <p>${vocationalSummary.body}</p>
+                    <p><strong>Perfil dominante:</strong> ${vocationalSummary.dominantProfile}</p>
+                    <p><strong>Perfil secundário:</strong> ${vocationalSummary.secondaryProfile}</p>
+                    <p><strong>Força principal:</strong> ${vocationalSummary.mainStrength}</p>
+                    <p><strong>Risco atual:</strong> ${vocationalSummary.currentRisk}</p>
+                    <p><strong>Ambiente favorável:</strong> ${vocationalSummary.favorableEnvironment}</p>
+                    <p><strong>Habilidade a desenvolver:</strong> ${vocationalSummary.skillToDevelop}</p>
+                    <p><strong>Momento atual:</strong> ${vocationalSummary.currentMoment}</p>
+                    <p><strong>Próximo passo de 7 dias:</strong> ${vocationalSummary.nextStep}</p>
+                    <p><strong>Frase de direção pessoal:</strong> ${vocationalSummary.directionPhrase}</p>
+                </div>
+                <div class="relationship-diagnostic-grid">
+                    <div class="diagnostic-mini-card diagnostic-mini-card-growth">
+                        <h3>Talentos percebidos</h3>
+                        <div class="plan-content">
+                            ${(vocationalSummary.talents || vocationalSummary.suggestedPaths || []).slice(0, 4).map(item => `<div class="plan-item">• ${item}</div>`).join('')}
+                        </div>
+                    </div>
+                    <div class="diagnostic-mini-card diagnostic-mini-card-neutral">
+                        <h3>Plano simples de 7 dias</h3>
                         <div class="plan-content">
                             ${(vocationalSummary.nextSteps || []).slice(0, 3).map(item => `<div class="plan-item">• ${item}</div>`).join('')}
                         </div>
@@ -3218,6 +4299,7 @@ class App {
                 relationshipAwarenessSummary,
                 relationshipSummary,
                 relationalReconstruction,
+                masculineSummary,
                 vocationalBridge,
                 vocationalSummary,
                 actionPlan
@@ -3228,11 +4310,14 @@ class App {
     generatePdfPremiumSummary(diagnostic) {
         const summaries = diagnostic?.summaries || {};
         const relationshipAwarenessSummary = summaries.relationshipAwarenessSummary || {};
+        const beliefSummary = summaries.beliefSummary || {};
         const relationshipSummary = summaries.relationshipSummary || {};
         const relationalReconstruction = summaries.relationalReconstruction || {};
+        const masculineSummary = summaries.masculineSummary || {};
         const vocationalBridge = summaries.vocationalBridge || {};
         const vocationalSummary = summaries.vocationalSummary || {};
         const actionPlan = summaries.actionPlan || {};
+        const needs = this.state.result.mainNeeds || {};
 
         const uniqueItems = (items, limit = 5) => {
             const seen = new Set();
@@ -3274,11 +4359,27 @@ class App {
 
         const nextRecommendedSteps = uniqueItems([
             relationshipSummary.practicalRecommendation,
+            ...(beliefSummary.practicalActions || []),
             ...(actionPlan.today || []),
             ...(relationshipSummary.recommendations || []),
+            masculineSummary.immediateStep,
             ...(vocationalSummary.nextSteps || []),
             ...(actionPlan.sevenDays || [])
         ], 6);
+
+        const enoughnessActions = uniqueItems(beliefSummary.practicalActions || [], 4);
+        const needsStatus = needs.relationshipStatus || this.state.user.relationshipStatus || 'single';
+        const fallbackNeedBank = this.getNeedResponseBank(needsStatus);
+        const needsTopNeeds = (needs.topThree || []).slice(0, 3).map(need => ({
+            title: need.title,
+            reading: need.personalizedReading || 'Observe como esta necessidade aparece na sua rotina.',
+            action: need.personalizedAction || 'Escolha uma aÃ§Ã£o simples para atender essa necessidade com maturidade.'
+        }));
+        const fallbackNeedsContext = ['certainty', 'connection', 'growth'].map(needId => ({
+            title: this.getNeedTitle(needId),
+            reading: fallbackNeedBank[needId]?.reading || 'Observe como esta necessidade aparece no seu momento atual.',
+            action: fallbackNeedBank[needId]?.action || 'Escolha uma aÃ§Ã£o pequena, concreta e sustentÃ¡vel para esta semana.'
+        }));
 
         return {
             relationshipHealth: {
@@ -3292,9 +4393,49 @@ class App {
             emotionalProfessionalBridge: relationshipSummary.emotionalProfessionalBridge || vocationalBridge.body || 'Sua vida emocional e sua vida profissional se afetam mutuamente; quando sua presença amadurece, os dois lados tendem a ganhar mais clareza.',
             relationalNextMove: relationshipSummary.practicalRecommendation || 'Escolha uma conversa, uma postura ou um limite para praticar com mais presença nesta semana.',
             bridgeNextMoves: uniqueItems(vocationalBridge.nextMoves || [], 3),
+            enoughness: {
+                title: beliefSummary.title || 'Crença de suficiência',
+                body: beliefSummary.body || 'A crença de não ser suficiente pede reconstrução por diálogo interno e ação concreta.',
+                practicalShift: beliefSummary.practicalShift || 'Trocar prova por presença e construir valor com repetição.',
+                actions: enoughnessActions.length > 0 ? enoughnessActions : [
+                    'Quando o pensamento "nÃ£o sou suficiente" aparecer, responda com uma frase curta e uma aÃ§Ã£o concreta.',
+                    'Cumpra uma promessa pequena hoje para fortalecer identidade por evidÃªncia, nÃ£o por discurso.',
+                    'Pare de tentar provar valor em excesso e escolha construir valor com constÃ¢ncia.'
+                ]
+            },
+            needsContext: {
+                relationshipStatusLabel: needs.relationshipStatusLabel || this.getRelationshipStatusLabel(needsStatus),
+                topNeeds: needsTopNeeds.length > 0 ? needsTopNeeds : fallbackNeedsContext
+            },
+            masculineEnergy: {
+                title: masculineSummary.title || 'Energia masculina em observação',
+                dominantPattern: masculineSummary.dominantPattern || 'padrão ainda não identificado',
+                body: masculineSummary.body || 'Sua energia diária influencia foco, autocontrole, presença e relacionamento.',
+                consequence: masculineSummary.consequence || 'Sem direção prática, a energia tende a seguir para distrações.',
+                risk: masculineSummary.risk || 'Continuar sem rotina mínima pode manter dispersão e baixa constância.',
+                hiddenStrength: masculineSummary.hiddenStrength || 'A força começa quando você decide conduzir o básico por alguns dias.',
+                habits: uniqueItems(masculineSummary.habits || [
+                    'Sono mais regular',
+                    'Movimento físico possível',
+                    'Redução de excessos',
+                    'Organização do ambiente',
+                    'Menos estímulos vazios'
+                ], 5),
+                sevenDayPlan: uniqueItems(masculineSummary.sevenDayPlan || this.getMasculineSevenDayPlan(), 7),
+                directionPhrase: masculineSummary.directionPhrase || 'Você não recupera sua força apenas pensando. Você recupera quando começa a se conduzir.'
+            },
             vocationalInitial: {
-                title: vocationalSummary.title || 'Direcionamento vocacional inicial',
-                body: vocationalSummary.body || 'Seu resultado vocacional inicial sugere um eixo para explorar com mais consciência.',
+                title: vocationalSummary.title || 'Direcionamento de propósito',
+                body: vocationalSummary.body || 'Seu resultado sugere um eixo de propósito e ação para explorar com mais consciência.',
+                dominantProfile: vocationalSummary.dominantProfile || vocationalSummary.title || 'Perfil em observação',
+                secondaryProfile: vocationalSummary.secondaryProfile || 'Perfil de apoio ainda em observação',
+                mainStrength: vocationalSummary.mainStrength || 'abertura para se observar com honestidade',
+                currentRisk: vocationalSummary.currentRisk || 'esperar clareza perfeita antes de testar uma ação simples',
+                favorableEnvironment: vocationalSummary.favorableEnvironment || 'ambientes seguros para testar e ajustar rota',
+                skillToDevelop: vocationalSummary.skillToDevelop || 'clareza prática e ação pequena',
+                directionPhrase: vocationalSummary.directionPhrase || 'Meu próximo passo não precisa ser perfeito; precisa ser verdadeiro, simples e sustentado.',
+                talents: uniqueItems(vocationalSummary.talents || vocationalSummary.suggestedPaths || [], 5),
+                blockingRisks: uniqueItems(vocationalSummary.blockingRisks || [vocationalSummary.currentRisk], 4),
                 currentMoment: vocationalSummary.currentMoment || 'Momento de exploração com mais observação',
                 clarity: vocationalSummary.clarity || 'clareza em construção',
                 suggestedPaths: uniqueItems(vocationalSummary.suggestedPaths || [], 4),
@@ -3323,7 +4464,7 @@ class App {
     }
 
     // Interpretar dados diagnósticos
-    interpretDiagnosticData(situation, needs, identity, microplan, beliefImpact, relationshipAwareness, relationshipImpact, vocationalDirection = {}) {
+    interpretDiagnosticData(situation, needs, identity, microplan, beliefImpact, relationshipAwareness, relationshipImpact, vocationalDirection = {}, masculineEnergy = {}) {
         let profileSummary = '';
         let strengths = [];
         let attentionAreas = [];
@@ -3388,6 +4529,11 @@ class App {
             strengths.push('Sua leitura emocional ja esta se conectando com direcao profissional e postura');
         }
 
+        if (masculineEnergy?.profileTitle) {
+            strengths.push(`Clareza sobre energia e autocontrole: ${masculineEnergy.profileTitle}`);
+            attentionAreas.push(`Padrão de energia dominante: ${masculineEnergy.dominantPattern}`);
+        }
+
         if (identity && identity.primaryPattern) {
             patternsSummary = `
                 <div class="pattern-insight">
@@ -3423,7 +4569,7 @@ class App {
     }
 
     // Gerar plano de ação em 3 timeframes
-    generateActionPlan(needs, identity, microplan, relationshipImpact, beliefImpact, vocationalDirection = {}) {
+    generateActionPlan(needs, identity, microplan, relationshipImpact, beliefImpact, vocationalDirection = {}, masculineEnergy = {}) {
         const today = [];
         const sevenDays = [];
         const twentyOneDays = [];
@@ -3440,6 +4586,12 @@ class App {
         if (relationshipImpact?.primaryArea?.title) {
             today.push(`Em uma interação importante de ${relationshipImpact.primaryArea.title.toLowerCase()}, fale com mais presença e menos defesa.`);
         }
+        if (needs?.relationshipStatusLabel) {
+            today.push(`Leve em conta seu momento ${needs.relationshipStatusLabel} antes de interpretar suas necessidades como carência, cobrança ou fraqueza.`);
+        }
+        if (masculineEnergy?.immediateStep) {
+            today.push(masculineEnergy.immediateStep);
+        }
         
         // PRÓXIMOS 7 DIAS
         if (microplan && microplan.actions) {
@@ -3449,6 +4601,12 @@ class App {
         }
         if (relationshipImpact?.recommendations?.length) {
             sevenDays.push(...relationshipImpact.recommendations.slice(0, 2));
+        }
+        if (needs?.personalizedActions?.length) {
+            sevenDays.push(...needs.personalizedActions.slice(0, 3));
+        }
+        if (masculineEnergy?.sevenDayPlan?.length) {
+            sevenDays.push(...masculineEnergy.sevenDayPlan.slice(0, 4));
         }
         sevenDays.push('Acompanhe sua consistência em uma nota ou app');
         sevenDays.push('Observe mudanças sutis em como você se sente e como os outros respondem à sua nova postura');
@@ -3463,7 +4621,10 @@ class App {
             twentyOneDays.push(`Fortaleça ${relationshipImpact.primaryArea.title.toLowerCase()} com mais presença, limite e verdade`);
         }
         if (vocationalDirection?.label) {
-            twentyOneDays.push(`Sustente seu eixo vocacional atual: ${vocationalDirection.label.toLowerCase()}`);
+            twentyOneDays.push(`Sustente seu eixo de propósito e ação atual: ${vocationalDirection.label.toLowerCase()}`);
+        }
+        if (masculineEnergy?.profileTitle) {
+            twentyOneDays.push(`Proteja sua energia masculina saudável mantendo o básico do perfil ${masculineEnergy.profileTitle.toLowerCase()}`);
         }
         twentyOneDays.push('Se possível, procure apoio profissional (terapeuta, mentor, coach) para aprofundar');
         twentyOneDays.push('Revise seu progresso e ajuste o plano conforme necessário');
@@ -3650,8 +4811,8 @@ class App {
         if (relationshipAwareness.severity === 'alto') {
             return {
                 level: 'alto',
-                title: `Seu desequilíbrio já está cobrando preço em ${primaryArea}`,
-                message: `Hoje ficou claro que ${patternLabel} não está afetando só seu emocional. Isso já mexe com atração, leveza, admiração, comunicação e até sua presença profissional.`,
+                title: `Seu padrão aparece primeiro em ${primaryArea}`,
+                message: `Hoje ficou claro que ${patternLabel} começa dentro, antes de virar atitude. Quando você percebe esse sinal cedo, fica mais fácil interromper o automático antes que ele pese na relação.`,
                 actionable: firstRecommendation,
                 chemistryInsight: relationshipAwareness.chemistryInsight
             };
@@ -3660,8 +4821,8 @@ class App {
         if (relationshipAwareness.severity === 'moderado') {
             return {
                 level: 'moderado',
-                title: `Você já sente o impacto em ${primaryArea}`,
-                message: `Seu resultado mostra sinais reais de que seu mundo interno está entrando na relação. A boa notícia é que isso ainda pode ser corrigido com verdade, presença e postura.`,
+                title: `Seu alerta principal está em ${primaryArea}`,
+                message: `Seu resultado mostra sinais reais de que seu mundo interno já está tentando conduzir suas respostas. A boa notícia é que consciência cedo ainda abre espaço para presença, verdade e postura.`,
                 actionable: firstRecommendation,
                 chemistryInsight: relationshipAwareness.chemistryInsight
             };
@@ -3669,8 +4830,8 @@ class App {
 
         return {
             level: 'baixo',
-            title: `Existe alerta importante em ${primaryArea}`,
-            message: 'Seu resultado ainda mostra uma base razoável, mas já existem sinais de que sua presença pode melhorar para proteger atração, respeito e conexão.',
+            title: `Existe um sinal inicial em ${primaryArea}`,
+            message: 'Seu resultado ainda mostra uma base razoável, mas já existem sinais internos que merecem atenção antes de virarem comportamento repetido.',
             actionable: firstRecommendation,
             chemistryInsight: relationshipAwareness.chemistryInsight
         };
@@ -3881,8 +5042,13 @@ class App {
             return;
         }
 
-        if (missionData?.questionType === 'vocational-assessment' && !answer) {
-            alert('Responda todas as perguntas para receber seu direcionamento vocacional inicial');
+        if (missionData?.questionType === 'masculine-energy' && !answer) {
+            alert('Responda todas as perguntas para revelar seu perfil de energia e autocontrole');
+            return;
+        }
+
+        if ((missionData?.questionType === 'purpose-assessment' || missionData?.questionType === 'vocational-assessment') && !answer) {
+            alert('Responda todas as perguntas para receber seu direcionamento de propósito');
             return;
         }
 
@@ -3929,6 +5095,9 @@ class App {
                 topThree: needsAnalysis.topThree,
                 allNeeds: needsAnalysis.allNeeds,
                 averageScore: needsAnalysis.averageScore,
+                relationshipStatus: needsAnalysis.relationshipStatus,
+                relationshipStatusLabel: needsAnalysis.relationshipStatusLabel,
+                personalizedActions: needsAnalysis.personalizedActions,
                 analyzedAt: new Date().toISOString()
             });
             
@@ -3937,6 +5106,12 @@ class App {
                     <h3 class="feedback-title">${feedback.title}</h3>
                     <p class="feedback-body">${feedback.message}</p>
                     <p class="feedback-insight">💡 ${feedback.insight}</p>
+                    <div class="microplan-actions">
+                        <h4>Ações alinhadas ao seu momento</h4>
+                        <div class="microplan-list">
+                            ${needsAnalysis.personalizedActions.slice(0, 3).map(item => `<div class="microplan-item">• ${item}</div>`).join('')}
+                        </div>
+                    </div>
                 </div>
             `;
         }
@@ -4077,14 +5252,60 @@ class App {
                 <div class="mission2-feedback feedback-moderado">
                     <h3 class="feedback-title">Seu plano ficou mais claro</h3>
                     <p class="feedback-body">Você escolheu começar por <strong>${selectedOption?.label || 'um próximo passo consciente'}</strong>. Isso ajuda a transformar clareza em direção.</p>
-                    <p class="feedback-insight">🎯 O próximo passo agora é alinhar essa reconstrução com sua direção vocacional.</p>
+                    <p class="feedback-insight">🎯 O próximo passo agora é fortalecer sua energia, disciplina e autocontrole para sustentar essa reconstrução.</p>
                 </div>
             `;
         }
-        else if (missionId === 9) {
+        else if (missionData.questionType === 'masculine-energy') {
+            const masculineEnergy = this.calculateMasculineEnergyProfile(answer);
+            const feedback = this.generateMasculineEnergyFeedback(masculineEnergy);
+
+            this.updateState('result.masculineEnergy', {
+                ...masculineEnergy
+            });
+            this.unlockBadge('directionRestored');
+
+            const habitsHtml = masculineEnergy.recommendedHabits
+                .slice(0, 4)
+                .map(item => `<div class="microplan-item">• ${item}</div>`)
+                .join('');
+            const planHtml = masculineEnergy.sevenDayPlan
+                .map(item => `<div class="microplan-item">• ${item}</div>`)
+                .join('');
+
+            feedbackHtml = `
+                <div class="mission6-feedback feedback-final">
+                    <h3 class="feedback-title">${feedback.title}</h3>
+                    <p class="feedback-body">${feedback.message}</p>
+                    <p class="feedback-body"><strong>Padrão dominante:</strong> ${masculineEnergy.dominantPattern}</p>
+                    <p class="feedback-body"><strong>Risco se continuar igual:</strong> ${masculineEnergy.risk}</p>
+                    <p class="feedback-body"><strong>Força escondida:</strong> ${masculineEnergy.hiddenStrength}</p>
+                    <div class="microplan-actions">
+                        <h4>Hábitos recomendados</h4>
+                        <div class="microplan-list">${habitsHtml}</div>
+                    </div>
+                    <div class="microplan-actions">
+                        <h4>Plano de 7 dias</h4>
+                        <div class="microplan-list">${planHtml}</div>
+                    </div>
+                    <p class="feedback-body"><strong>Próximo passo imediato:</strong> ${feedback.actionable}</p>
+                    <p class="feedback-encouragement"><strong>Você não recupera sua força apenas pensando. Você recupera quando começa a se conduzir.</strong></p>
+                </div>
+            `;
+        }
+        else if (missionData.questionType === 'purpose-assessment' || missionData.questionType === 'vocational-assessment') {
             const vocationalDirection = this.calculateMission9VocationalDirection(answer);
             const feedback = this.generateMission9Feedback(vocationalDirection);
 
+            this.updateState('purposeProfile', vocationalDirection.purposeProfile);
+            this.updateState('purposeSecondaryProfile', vocationalDirection.purposeSecondaryProfile);
+            this.updateState('purposeActionPlan', vocationalDirection.purposeActionPlan);
+            this.updateState('result.purposeDirection', {
+                ...vocationalDirection
+            });
+            this.updateState('result.purposeProfile', vocationalDirection.purposeProfile);
+            this.updateState('result.purposeSecondaryProfile', vocationalDirection.purposeSecondaryProfile);
+            this.updateState('result.purposeActionPlan', vocationalDirection.purposeActionPlan);
             this.updateState('result.vocationalDirection', {
                 ...vocationalDirection
             });
@@ -4093,9 +5314,12 @@ class App {
                 <div class="mission6-feedback feedback-final">
                     <h3 class="feedback-title">${feedback.title}</h3>
                     <p class="feedback-body">${feedback.message}</p>
-                    <p class="feedback-body"><strong>Direção prática:</strong> ${feedback.actionable}</p>
-                    <p class="feedback-body"><strong>Momento atual:</strong> ${vocationalDirection.currentMomentLabel}</p>
-                    <p class="feedback-body"><strong>Clareza:</strong> ${vocationalDirection.clarityLabel}</p>
+                    <p class="feedback-body"><strong>Perfil secundário:</strong> ${vocationalDirection.purposeSecondaryProfile}</p>
+                    <p class="feedback-body"><strong>Força principal:</strong> ${vocationalDirection.mainStrength}</p>
+                    <p class="feedback-body"><strong>Ambiente favorável:</strong> ${vocationalDirection.favorableEnvironment}</p>
+                    <p class="feedback-body"><strong>Habilidade a desenvolver:</strong> ${vocationalDirection.skillToDevelop}</p>
+                    <p class="feedback-body"><strong>Próximo passo de 7 dias:</strong> ${feedback.actionable}</p>
+                    <p class="feedback-body"><strong>Frase de direção:</strong> ${vocationalDirection.directionPhrase}</p>
                 </div>
             `;
         }
@@ -4178,8 +5402,11 @@ class App {
     startJourney() {
         const userNameInput = document.getElementById('user-name');
         const userName = userNameInput ? userNameInput.value.trim() : '';
+        const relationshipStatusInput = document.querySelector('input[name="relationship-status"]:checked');
+        const relationshipStatus = relationshipStatusInput ? relationshipStatusInput.value : 'single';
 
         this.updateState('user.name', userName || null);
+        this.updateState('user.relationshipStatus', relationshipStatus);
         this.updateState('progress.currentMission', 1);
         this.updateState('missions.1.startedAt', new Date().toISOString());
         this.navigateTo('journey-map');
@@ -4553,12 +5780,46 @@ class App {
                             <p>${pdfSummary.emotionalProfessionalBridge}</p>
                         </div>
                         <div class="summary-card summary-card-soft">
-                            <h3>Vocacional inicial</h3>
+                            <h3>Energia e autocontrole</h3>
+                            <p><strong>${pdfSummary.masculineEnergy.title}</strong></p>
+                            <p>${pdfSummary.masculineEnergy.dominantPattern}</p>
+                        </div>
+                        <div class="summary-card summary-card-soft">
+                            <h3>Propósito e ação</h3>
                             <p><strong>${pdfSummary.vocationalInitial.title}</strong></p>
-                            <p>${pdfSummary.vocationalInitial.currentMoment} com ${pdfSummary.vocationalInitial.clarity}.</p>
+                            <p>${pdfSummary.vocationalInitial.dominantProfile} com apoio de ${pdfSummary.vocationalInitial.secondaryProfile}.</p>
                         </div>
                     </div>
                     <p class="premium-note">Este documento organiza seus principais sinais, eixos de reconstrução e próximos passos recomendados de forma prática e personalizada.</p>
+                </div>
+
+                <!-- SUFICIÊNCIA INTERNA -->
+                <div class="section">
+                    <h2>🧠 Eu Sou Suficiente na Prática</h2>
+                    <div class="accent-line"></div>
+                    <div class="bridge-box">
+                        <p><strong>${pdfSummary.enoughness.title}</strong></p>
+                        <p>${pdfSummary.enoughness.body}</p>
+                        <p><strong>Ajuste-chave:</strong> ${pdfSummary.enoughness.practicalShift}</p>
+                        ${pdfSummary.enoughness.actions.map(item => `<div class="plan-item">• ${item}</div>`).join('')}
+                    </div>
+                </div>
+
+                <!-- NECESSIDADES PERSONALIZADAS -->
+                <div class="section">
+                    <h2>🧩 Necessidades Humanas e Momento Relacional</h2>
+                    <div class="accent-line"></div>
+                    <p><strong>Status informado:</strong> ${pdfSummary.needsContext.relationshipStatusLabel}</p>
+                    <p>Esta leitura ajusta as 6 necessidades humanas ao seu momento atual, para evitar orientação genérica.</p>
+                    <div class="pdf-two-column">
+                        ${pdfSummary.needsContext.topNeeds.map(need => `
+                            <div class="signal-card">
+                                <h3>${need.title}</h3>
+                                <p><strong>Leitura:</strong> ${need.reading}</p>
+                                <p><strong>Ação prática:</strong> ${need.action}</p>
+                            </div>
+                        `).join('')}
+                    </div>
                 </div>
 
                 <!-- PAINEL RELACIONAL -->
@@ -4611,26 +5872,60 @@ class App {
                     </div>
                 </div>
 
-                <!-- DIRECIONAMENTO VOCACIONAL -->
+                <!-- SAÚDE MASCULINA -->
                 <div class="section">
-                    <h2>🧭 Resultado Vocacional Inicial</h2>
+                    <h2>🧭 Saúde Masculina, Energia e Autocontrole</h2>
+                    <div class="accent-line"></div>
+                    <div class="bridge-box">
+                        <p><strong>Perfil identificado:</strong> ${pdfSummary.masculineEnergy.title}</p>
+                        <p><strong>Padrão dominante:</strong> ${pdfSummary.masculineEnergy.dominantPattern}</p>
+                        <p>${pdfSummary.masculineEnergy.body}</p>
+                        <p><strong>Impacto na vida pessoal e nos relacionamentos:</strong> ${pdfSummary.masculineEnergy.consequence}</p>
+                        <p><strong>Risco de bloqueio:</strong> ${pdfSummary.masculineEnergy.risk}</p>
+                        <p><strong>Força escondida:</strong> ${pdfSummary.masculineEnergy.hiddenStrength}</p>
+                        <p><strong>Frase de direção pessoal:</strong> ${pdfSummary.masculineEnergy.directionPhrase}</p>
+                    </div>
+                    <div class="pdf-two-column">
+                        <div class="signal-card">
+                            <h3>Hábitos recomendados</h3>
+                            <ul class="signal-list">
+                                ${pdfSummary.masculineEnergy.habits.map(item => `<li>${item}</li>`).join('')}
+                            </ul>
+                        </div>
+                        <div class="signal-card">
+                            <h3>Plano de 7 dias</h3>
+                            <ul class="signal-list">
+                                ${pdfSummary.masculineEnergy.sevenDayPlan.map(item => `<li>${item}</li>`).join('')}
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- DIRECIONAMENTO DE PROPÓSITO -->
+                <div class="section">
+                    <h2>🧭 Direcionamento de Propósito</h2>
                     <div class="accent-line"></div>
                     <div class="bridge-box">
                         <p><strong>${pdfSummary.vocationalInitial.title}</strong></p>
                         <p>${pdfSummary.vocationalInitial.body}</p>
-                        <p><strong>Momento atual:</strong> ${pdfSummary.vocationalInitial.currentMoment}</p>
-                        <p><strong>Grau de clareza:</strong> ${pdfSummary.vocationalInitial.clarity}</p>
-                        <p><strong>Próximo passo:</strong> ${pdfSummary.vocationalInitial.nextStep}</p>
+                        <p><strong>Perfil dominante:</strong> ${pdfSummary.vocationalInitial.dominantProfile}</p>
+                        <p><strong>Perfil secundário:</strong> ${pdfSummary.vocationalInitial.secondaryProfile}</p>
+                        <p><strong>Talentos percebidos:</strong> ${pdfSummary.vocationalInitial.talents.join(', ')}</p>
+                        <p><strong>Riscos de bloqueio:</strong> ${pdfSummary.vocationalInitial.blockingRisks.join(', ')}</p>
+                        <p><strong>Ambiente favorável:</strong> ${pdfSummary.vocationalInitial.favorableEnvironment}</p>
+                        <p><strong>Habilidade a desenvolver:</strong> ${pdfSummary.vocationalInitial.skillToDevelop}</p>
+                        <p><strong>Próxima ação recomendada:</strong> ${pdfSummary.vocationalInitial.nextStep}</p>
+                        <p><strong>Frase de direção pessoal:</strong> ${pdfSummary.vocationalInitial.directionPhrase}</p>
                     </div>
                     <div class="pdf-two-column">
                         <div class="signal-card">
-                            <h3>Caminhos com mais aderência agora</h3>
+                            <h3>Talentos percebidos</h3>
                             <ul class="signal-list">
-                                ${pdfSummary.vocationalInitial.suggestedPaths.map(item => `<li>${item}</li>`).join('')}
+                                ${pdfSummary.vocationalInitial.talents.map(item => `<li>${item}</li>`).join('')}
                             </ul>
                         </div>
                         <div class="signal-card">
-                            <h3>Próximos testes vocacionais</h3>
+                            <h3>Plano simples de 7 dias</h3>
                             <ul class="signal-list">
                                 ${pdfSummary.vocationalInitial.nextSteps.map(item => `<li>${item}</li>`).join('')}
                             </ul>
@@ -4729,6 +6024,8 @@ class App {
                 pontosChave: [
                     'Você identificou padrões como rigidez, passividade, fuga emocional ou controle excessivo',
                     'Equilíbrio não é ser "mais masculino" ou "mais feminino"',
+                    'Energia masculina saudável traz direção, estrutura e decisão; energia feminina saudável traz abertura, sensibilidade e leveza',
+                    'Polaridade funciona como bateria: polos diferentes não competem, criam circulação de energia quando existe respeito',
                     'Maturidade é integração: firmeza com calor, ação com presença'
                 ],
                 conclusao: 'Você reconhece sua armadura. A questão agora é: ela protege ou aprisiona?'
@@ -4785,14 +6082,24 @@ class App {
                 conclusao: 'Você chegou ao final com clareza. Agora a jornada continua na prática.'
             },
             {
-                titulo: '9. Direcionamento Vocacional Final',
-                resumo: 'Sua direção profissional responde ao seu estado interno. Nesta etapa, você recebeu um direcionamento inicial de perfil, momento e caminhos profissionais mais coerentes com sua fase atual.',
+                titulo: '9. Saúde Masculina, Energia e Autocontrole',
+                resumo: 'Você observou como direção, hábitos, prazer imediato, foco e disciplina influenciam energia diária, autoconfiança, relacionamentos, trabalho e propósito.',
                 pontosChave: [
-                    'Você identificou um perfil predominante de direção vocacional e um perfil de apoio',
-                    'Seu resultado considera energia predominante, clareza, estilo, habilidades e desejos recorrentes',
-                    'Direção vocacional aqui funciona como bússola inicial de reflexão, não como sentença'
+                    'Energia masculina saudável é direção, presença, disciplina, domínio próprio e responsabilidade',
+                    'Pequenas repetições diárias constroem ou enfraquecem identidade',
+                    'Você recebeu um perfil de energia, hábitos recomendados e um plano simples de 7 dias'
                 ],
-                conclusao: 'Você saiu com um eixo vocacional mais coerente com o momento que está vivendo.'
+                conclusao: 'Você não recupera sua força apenas pensando. Você recupera quando começa a se conduzir.'
+            },
+            {
+                titulo: '10. Direcionamento de Propósito e Perfil de Ação',
+                resumo: 'Sua direção prática responde ao seu estado interno. Nesta etapa, você recebeu uma leitura de inclinações, talentos percebidos, energia de ação e próximos passos coerentes com sua fase atual.',
+                pontosChave: [
+                    'Você identificou um perfil dominante e um perfil secundário de ação',
+                    'Seu resultado considera energia predominante, talentos percebidos, riscos de bloqueio e habilidade a desenvolver',
+                    'Este direcionamento funciona como bússola prática de reflexão, não como sentença'
+                ],
+                conclusao: 'Você saiu com um eixo de propósito e ação mais coerente com o momento que está vivendo.'
             }
         ];
 

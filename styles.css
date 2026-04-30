@@ -759,6 +759,54 @@ p {
     margin: 0 auto var(--spacing-md);
 }
 
+.relationship-status-select {
+    width: min(100%, 620px);
+    margin: 0 auto var(--spacing-md);
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--spacing-sm);
+}
+
+.relationship-status-title {
+    grid-column: 1 / -1;
+    margin: 0;
+    color: var(--color-primary);
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+.relationship-status-option {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--spacing-xs);
+    min-height: 48px;
+    padding: var(--spacing-sm);
+    border: 1px solid var(--color-border);
+    border-radius: 4px;
+    background: white;
+    cursor: pointer;
+    transition: var(--transition);
+    font-size: 0.9rem;
+    color: var(--color-text);
+}
+
+.relationship-status-option:hover {
+    border-color: var(--color-accent);
+}
+
+.relationship-status-option input {
+    accent-color: var(--color-primary);
+}
+
+.relationship-status-option.selected,
+.relationship-status-option:has(input:checked) {
+    border-color: var(--color-primary);
+    background: rgba(212, 175, 55, 0.08);
+    color: var(--color-primary);
+    font-weight: 600;
+}
+
 /* ===== MISSÃO 1: ASSESSMENT ===== */
 .mission-intro-section {
     background: linear-gradient(135deg, rgba(212, 175, 55, 0.08), rgba(212, 175, 55, 0.02));
@@ -794,6 +842,63 @@ p {
     flex-direction: column;
     gap: var(--spacing-lg);
     margin-bottom: var(--spacing-lg);
+}
+
+.purpose-assessment-progress {
+    padding: var(--spacing-sm) var(--spacing-md);
+    margin: 0 0 var(--spacing-md);
+    border: 1px solid rgba(212, 175, 55, 0.24);
+    border-radius: 4px;
+    background: rgba(212, 175, 55, 0.06);
+}
+
+.purpose-progress-copy {
+    display: flex;
+    justify-content: space-between;
+    gap: var(--spacing-sm);
+    margin-bottom: var(--spacing-xs);
+    color: var(--color-primary);
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.masculine-module-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--spacing-md);
+    margin-top: var(--spacing-md);
+}
+
+.masculine-module-card {
+    margin: 0;
+}
+
+.masculine-affirmations {
+    display: grid;
+    gap: var(--spacing-xs);
+    margin-top: var(--spacing-sm);
+}
+
+.masculine-affirmation {
+    padding: var(--spacing-sm);
+    border-left: 3px solid var(--color-accent);
+    background: rgba(212, 175, 55, 0.08);
+    color: var(--color-primary);
+    font-weight: 600;
+    line-height: 1.5;
+}
+
+.masculine-question-card {
+    border-left: 4px solid var(--color-accent);
+}
+
+.masculine-scale {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.masculine-scale-item {
+    min-height: 96px;
 }
 
 .assessment-question {
@@ -2437,8 +2542,20 @@ p {
         padding-bottom: 8.5rem;
     }
 
+    .masculine-module-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .masculine-scale {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
     .welcome-screen {
         padding: var(--spacing-md) var(--spacing-sm);
+    }
+
+    .relationship-status-select {
+        grid-template-columns: 1fr;
     }
 
     .floating-whatsapp-button {
